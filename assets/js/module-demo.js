@@ -199,8 +199,32 @@
     }).join('')+'</div>';
   }
   function dashboardHeatmap(){
-    const h=D.dashboardHeatmap(state),max=Math.max(...h.values,1);
-    return `<details class="demo-dashboard-heatmap"><summary><strong>🔥 Heatmap</strong><span>Drukst: ${h.peakDay} · ${h.peakTime} uur</span></summary><div class="demo-heatmap-content"><p>Fictieve verdeling van ${number(h.count)} orders uit de laatste demomaand. Een intensere kleur betekent meer orders.</p><div class="demo-heatmap-scroll"><div class="demo-heatmap-grid"><span></span>${h.times.map(t=>`<span class="demo-heatmap-label">${t}</span>`).join('')}${h.days.map((d,i)=>`<span class="demo-heatmap-day">${d}</span>`+h.times.map((t,j)=>{const count=h.values[i*6+j],level=count?Math.max(1,Math.ceil(count/max*4)):0;return `<span class="demo-heatmap-cell" data-level="${level}" aria-label="${d}, ${t} uur: ${count} orders">${count}</span>`;}).join('')).join('')}</div></div><div class="demo-heatmap-key"><span>Minder</span>${[0,1,2,3,4].map(n=>`<i class="demo-heatmap-cell" data-level="${n}"></i>`).join('')}<span>Meer orders</span></div></div></details>`;
+    const heatmap=D.dashboardHeatmap(state);
+    const lowest=Math.max(0,Math.min(...heatmap.values)),highest=Math.max(...heatmap.values);
+    const rows=heatmap.days.map((day,dayIndex)=>{
+      const cells=heatmap.times.map((time,hourIndex)=>{
+        const amount=heatmap.values[dayIndex*12+hourIndex];
+        const ratio=highest>lowest?(amount-lowest)/(highest-lowest):0;
+        const level=Math.min(4,Math.floor(ratio*5))+1;
+        return `<td><span class="dashboard-heatmap-value" data-heat-level="${level}" title="${esc(money(amount))}">${number(Math.round(amount))}</span></td>`;
+      }).join('');
+      return `<tr><th scope="row">${esc(day)}</th>${cells}</tr>`;
+    }).join('');
+    const peak=highest?'Drukst: '+heatmap.peakDay+' · '+heatmap.peakTime+' uur':'Nog geen omzetdata';
+    return `<details class="demo-dashboard-heatmap dashboard-heatmap"><summary><strong><i class="dashboard-heatmap-flame" aria-hidden="true">🔥</i>Heatmap</strong><span>${esc(peak)}</span></summary>
+      <div class="dashboard-heatmap-content">
+        <p class="dashboard-heatmap-caption">Gemiddelde omzet in € per tijdvak · laatste 30 dagen</p>
+        <p class="demo-country-note">Fictieve verdeling over de vaste demoperiode. Bedragen zijn gemiddelden per weekdag en tijdvak, na retouren en exclusief btw.</p>
+        <p class="dashboard-heatmap-scroll-hint">Veeg naar links of rechts voor meer tijdvakken</p>
+        <div class="dashboard-heatmap-grid">
+          <div class="dashboard-heatmap-days" aria-hidden="true">${heatmap.days.map(day=>'<span>'+esc(day)+'</span>').join('')}</div>
+          <div class="dashboard-heatmap-scroll" role="region" aria-label="Gemiddelde omzet in € per tijdvak · laatste 30 dagen" tabindex="0">
+            <table class="dashboard-heatmap-table" aria-label="Gemiddelde omzet in € per tijdvak · laatste 30 dagen"><colgroup><col class="dashboard-heatmap-rowheader"></colgroup>
+              <thead><tr><td></td>${heatmap.times.map(time=>'<th scope="col">'+time+'</th>').join('')}</tr></thead><tbody>${rows}</tbody></table>
+          </div>
+        </div>
+        <div class="dashboard-heatmap-legend"><span>Minder omzet</span><span aria-hidden="true">${[1,2,3,4,5].map(level=>'<i data-heat-level="'+level+'"></i>').join('')}</span><span>Meer omzet</span></div>
+      </div></details>`;
   }
   function dashboardForecasts(){
     return '<section class="demo-dashboard-section"><h2>Forecasting</h2><div class="demo-forecast-years">'+D.annualForecast(state).map(f=>`<button class="demo-dashboard-tile demo-forecast-year" type="button" data-forecast-year="${f.year}"><span class="demo-dashboard-tile-top"><span>Forecast ${f.year}</span><small class="demo-forecast-gross-profit">Brutowinst ${esc(money(f.grossProfit))}</small></span><div class="demo-forecast-pair"><div><span>Omzet</span><strong>${esc(money(f.revenue))}</strong>${dashboardDelta(f.revenue,f.previous)}</div><div><span>EBIT</span><strong>${esc(money(f.ebit))}</strong><small>${esc(pct(safeRatio(f.ebit,f.revenue)))}</small></div></div></button>`).join('')+'</div></section>' +'<details class="demo-forecast-method"><summary>Hoe komt deze voorbeeldforecast tot stand?</summary><p>Voor 2026 vullen we januari tot en met oktober aan met november en december, op basis van de eerdere verkoophistorie en de groei tegenover vorig jaar. Het scenario voor 2027 rekent met 15% extra omzet. Het groeiscenario in Forecasting past beide ramingen aan. EBIT trekt inkoop, kanaal-, verzend- en advertentiekosten en € 420 vaste kosten per maand af. Alle uitkomsten zijn fictieve rekenvoorbeelden.</p></details>';

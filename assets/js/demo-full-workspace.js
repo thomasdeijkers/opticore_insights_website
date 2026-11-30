@@ -266,6 +266,7 @@
       node.innerHTML=(nativeMarketing||page==='bol-ranking'||page==='ranking-movers'?'':nav)+(!nativeMarketing&&filterPages.includes(page)&&!forecastYear?filters():'')+renderers[page]();
       if(page==='wms')window.DemoWms.mount(node,{api:wmsApi(),D,state:state(),tab,refresh,navigate});
       if(page==='orders-pakken'){const picking=window.DemoPicklist.model(state(),client(),D);window.DemoPicklist.mount(node.querySelector('[data-warehouse-picklist]'),{...picking,tab:client().pickTab||tab,onTab:value=>client().pickTab=value});}
+      window.DemoHeatmap?.mount(node);
       const detailNodes=node.querySelectorAll('details');openDetails.forEach(i=>{if(detailNodes[i])detailNodes[i].open=true;});node.querySelectorAll('.picklist-item').forEach(row=>row.querySelector('.picklist-item-main')?.setAttribute('aria-expanded',String(row.querySelector('.picklist-item-description')?.open||false)));lastRendered=page+'|'+tab;
       const tools=root.querySelector('.workspace-heading-actions');tools.innerHTML=button('Excel / CSV export','export','','','download')+button('Reset filters','reset-filters','','is-orange','reset');
       tools.hidden=page==='dashboard';

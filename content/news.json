@@ -1,6 +1,70 @@
 {
   "articles": [
     {
+      "slug": "webapp-omzetheatmap-weekdag-tijdvak",
+      "kind": "inzicht",
+      "title": "Op welke dagen en tijden komt je omzet binnen?",
+      "seo_title": "Op welke dagen en tijden komt je omzet binnen?",
+      "description": "Bekijk de omzetheatmap in de WebApp-demo. Vergelijk gemiddelde omzet per weekdag en tijdvak, met fictieve gegevens en beelden voor elk apparaat.",
+      "summary": "Je omzet kan sterk verschillen per dag en tijdstip. De heatmap in onze WebApp-demo laat zien hoe je die verschillen bekijkt, met gemiddelde omzet per weekdag en tijdvak.",
+      "published_at": "2026-11-30T03:00:00+01:00",
+      "modified_at": "2026-11-30T03:00:00+01:00",
+      "sections": [
+        {
+          "heading": "Dezelfde weekdag eerlijk vergelijken",
+          "paragraphs": [
+            "Een hoog totaal op maandag hoeft niet te betekenen dat een maandag gemiddeld meer omzet oplevert. In een periode kunnen bijvoorbeeld vijf maandagen en vier dinsdagen vallen. De heatmap deelt de omzet daarom door het aantal keer dat die weekdag in de periode voorkomt.",
+            "Elke rij is een weekdag en elke kolom een tijdvak van twee uur. Een bedrag geeft de gemiddelde netto omzet in dat tijdvak weer, na retouren en exclusief btw. De verdeling in de demo is fictief en sluit aan op de vaste demomaand."
+          ],
+          "screenshots": {
+            "module": "omzetheatmap",
+            "views": [
+              "gesloten",
+              "weekraster"
+            ]
+          }
+        },
+        {
+          "heading": "Van groen naar rood",
+          "paragraphs": [
+            "Groen hoort bij de lagere bedragen in het getoonde overzicht. Via geel en oranje loopt de kleur op naar rood voor de hoogste bedragen. De melding bovenaan benoemt de weekdag en het tijdvak met de hoogste gemiddelde omzet.",
+            "De kleuren laten de onderlinge verdeling zien. Om te begrijpen wat een patroon voor je bedrijf betekent, kun je ook omzet per verkoopkanaal, kosten en bedrijfsresultaat bekijken. De heatmap op zichzelf verklaart niet waardoor een verschil ontstaat."
+          ],
+          "screenshots": {
+            "module": "omzetheatmap",
+            "views": [
+              "kanalen",
+              "maandoverzicht"
+            ]
+          }
+        },
+        {
+          "heading": "Zelf openen en door de tijdvakken bladeren",
+          "paragraphs": [
+            "Open het Management Dashboard in de demo en klap Heatmap open. Op een smaller scherm start het raster bij de uren overdag. Veeg of scrol horizontaal om andere uren te bekijken. De weekdagen blijven links staan. Met het toetsenbord kun je het raster selecteren en met de pijltjestoetsen scrollen.",
+            "De heatmap is een bestaande functie van onze WebApp die we in de publieke demo verder uitwerken. De schermbeelden tonen dezelfde demonstratie in Nederlands, Engels, Duits en Frans, op telefoon, tablet en desktop. Alle bedragen en patronen zijn fictieve voorbeelden."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bekijk de interactieve WebApp-demo",
+          "url": "/demo/modulaire-webapp/",
+          "checked": "2026-11-30"
+        }
+      ],
+      "related": [
+        {
+          "title": "Bekijk de interactieve WebApp-demo",
+          "url": "/demo/modulaire-webapp/"
+        },
+        {
+          "title": "Ontdek welke modules bij jouw bedrijf passen",
+          "url": "/modulaire-webapp/"
+        }
+      ]
+    },
+    {
       "slug": "webapp-jaarverwachting-omzet-resultaat",
       "kind": "inzicht",
       "title": "Omzet en bedrijfsresultaat samen bekijken in je jaarverwachting",
@@ -27,8 +91,15 @@
           "heading": "Vergelijken in de demo",
           "paragraphs": [
             "Open het Management Dashboard in de demo en scrol naar de jaarverwachtingen. Op een breed scherm staan de jaren naast elkaar, op een telefoon onder elkaar. Hoger op het dashboard staan de omzet en het netto resultaat van de fictieve demomaand.",
-            "Klik op een jaarkaart om Forecasting te openen en vergelijk daar een ander groeiscenario. Kijk vervolgens wat er verandert aan omzet én EBIT. De getallen op het scherm zijn fictief, net als het rekenvoorbeeld hierboven."
-          ]
+            "Klik op een jaarkaart om de exploitatie van dat jaar te openen. Daar zie je hoe omzet, directe kosten en vaste kosten samen het EBIT bepalen. Wil je het groeiscenario aanpassen, open dan Forecasting via het menu. De getallen op het scherm zijn fictief."
+          ],
+          "screenshots": {
+            "module": "jaarverwachting",
+            "views": [
+              "jaardetail",
+              "scenario"
+            ]
+          }
         }
       ],
       "sources": [

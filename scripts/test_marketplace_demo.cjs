@@ -37,8 +37,13 @@ assert(latest.some(m=>m.current.revenue<m.previous.revenue),'A declining channel
 assert(latest.some(m=>m.current.revenue>m.previous.revenue),'A growing channel demonstrates green YoY');
 for(const id of ['mediamarkt','kaufland']){assert(D.totals(s,1,id).revenue>0);assert(s.orders.some(o=>o.channel===id));}
 const heatmap=D.dashboardHeatmap(s);
-assert.equal(heatmap.values.length,42);assert.equal(heatmap.values.reduce((a,b)=>a+b,0),heatmap.count);
-assert(heatmap.values.every(n=>Number.isInteger(n)&&n>=0));
+assert.equal(heatmap.values.length,84);
+assert.equal(heatmap.times.length,12);
+assert.equal(heatmap.dayCounts.reduce((sum,count)=>sum+count,0),30);
+assert(Math.abs(heatmap.revenue.reduce((sum,amount)=>sum+amount,0)-D.totals(s,1).revenue)<1e-7);
+assert(heatmap.values.every((amount,index)=>Number.isFinite(amount)&&amount>=0&&Math.abs(amount*heatmap.dayCounts[Math.floor(index/12)]-heatmap.revenue[index])<1e-7));
+const emptyHeatmap=D.createState();emptyHeatmap.products=[];
+assert(D.dashboardHeatmap(emptyHeatmap).values.every(amount=>amount===0));
 const forecasts=D.annualForecast(s);assert.deepEqual(forecasts.map(f=>f.year),[2026,2027]);
 assert(forecasts.every(f=>Number.isFinite(f.ebit)&&f.revenue>0));
 for(const item of forecasts){

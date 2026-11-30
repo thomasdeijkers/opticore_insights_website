@@ -51,6 +51,20 @@
         "https://opticore-insights.nl/fr/actualites/previsions-annuelles-chiffre-affaires-et-resultat/"
       ],
       "verified_at": "2026-11-16T03:38:59.878406+01:00"
+    },
+    {
+      "slug": "webapp-omzetheatmap-weekdag-tijdvak",
+      "status": "concept",
+      "earliest_publication": "2026-11-30",
+      "title": "Op welke dagen en tijden komt je omzet binnen?",
+      "source_commit": "e47e40c1b0be408e05401bafe414e8a274d2c9ca",
+      "source_release": "Existing owner-app revenue heatmap; explain its use and extend the public fictional demo. Do not describe it as a new owner-app release this week.",
+      "dashboard_id": "webapp-omzetheatmap-weekdag-tijdvak",
+      "remaining_work": [
+        "Explicit dashboard approval",
+        "Exact-candidate publication with the reviewed date step",
+        "Successful website deployment and live verification in all languages"
+      ]
     }
   ]
 }

@@ -88,12 +88,19 @@
     }).reverse();
   }
   function dashboardHeatmap(state){
-    const count=channels.reduce((n,c)=>n+channelMonths(state,c.id)[0].current.orders,0);
-    const days=['Maandag','Dinsdag','Woensdag','Donderdag','Vrijdag','Zaterdag','Zondag'],times=['00–04','04–08','08–12','12–16','16–20','20–24'];
-    const weights=days.flatMap((_,d)=>times.map((_,h)=>[1.35,1.08,1,.96,.9,.75,.65][d]*[.1,.16,.65,.8,1.4,.72][h]));
-    const sum=weights.reduce((a,b)=>a+b,0),values=weights.map(w=>Math.floor(count*w/sum));
-    weights.map((w,i)=>({i,remainder:count*w/sum-values[i]})).sort((a,b)=>b.remainder-a.remainder||a.i-b.i).slice(0,count-values.reduce((a,b)=>a+b,0)).forEach(x=>values[x.i]++);
-    const peak=values.indexOf(Math.max(...values));return {days,times,values,count,peakDay:days[Math.floor(peak/6)],peakTime:times[peak%6]};
+    const days=['Maandag','Dinsdag','Woensdag','Donderdag','Vrijdag','Zaterdag','Zondag'];
+    const times=Array.from({length:12},(_,index)=>String(index*2).padStart(2,'0')+'–'+String(index*2+2).padStart(2,'0'));
+    // Fixed fictional period 2–31 October 2026 matches the latest demo month.
+    const dayCounts=[4,4,4,4,5,5,4];
+    const dayWeights=[1.35,1.08,1,.96,.9,.75,.65];
+    const hourWeights=[.06,.04,.05,.11,.3,.35,.38,.42,.8,.6,.35,.37];
+    const weights=days.flatMap((_,day)=>times.map((_,hour)=>dayCounts[day]*dayWeights[day]*hourWeights[hour]));
+    const totalRevenue=totals(state,1).revenue||0;
+    const cents=allocateCount(Math.round(totalRevenue*100),weights);
+    const revenue=cents.map(value=>value/100);
+    const values=revenue.map((value,index)=>value/dayCounts[Math.floor(index/12)]);
+    const peak=values.indexOf(Math.max(...values));
+    return {days,times,dayCounts,revenue,values,totalRevenue,peakDay:days[Math.floor(peak/12)],peakTime:times[peak%12]};
   }
   function annualForecast(state){
     const all=totals(state),old=totals(state,12,'all',true),factor=Math.max(.3,(old.revenue?all.revenue/old.revenue:1)*(1+state.growth/100));

@@ -638,7 +638,7 @@
   "nativePicklistReference": "opticore-intern@253e6357",
   "latestReview": "opticore-intern@377e1af6",
   "latestBreadthAudit": {
-    "date": "2026-11-09",
+    "date": "2026-11-30",
     "pages": 50,
     "pageTabViews": 107,
     "languages": [
@@ -655,10 +655,10 @@
     "scope": "Existing demo rendering; does not claim parity with all latest app changes."
   },
   "latestTargetedReview": {
-    "date": "2026-11-23",
-    "source": "opticore-intern@691c9332469c16e668febf8d6be169e230db8593",
-    "deployment": "https://github.com/thomasdeijkers/opticore-intern/actions/runs/45057417473",
-    "scope": "Annual forecast card gross profit, compact layout and year-specific finance navigation. Other recent app changes remain pending.",
-    "review_document": "docs/website-concepts/2026-11-23-forecast.md"
+    "date": "2026-11-30",
+    "source": "opticore-intern@e47e40c1b0be408e05401bafe414e8a274d2c9ca",
+    "deployment": "https://github.com/thomasdeijkers/opticore-intern/actions/runs/46295146653",
+    "scope": "Revenue heatmap, weekday averages, two-hour grid, responsive scroll and translated article navigation. Other app changes remain pending.",
+    "review_document": "docs/website-concepts/2026-11-30-heatmap.md"
   }
 }
