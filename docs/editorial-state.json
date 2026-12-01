@@ -336,6 +336,31 @@
       "verification": "Deployment succeeded. Four-language public live controls passed at 390/834/1440 px with the normal login gate. Normal session GETs returned 200 in four languages. Deeper year navigation, settings, reload/reset and values passed twelve local browser combinations against identical deployed sources, allowing Git line-ending normalization. All sixty forecast screenshot variants and unchanged existing articles verified.",
       "resolved_verification_issue": "Windows CRLF/LF difference corrected in read-only source comparison; a transient HTTP 429 from redundant session checks cleared with paced normal page loads. No redeployment was performed.",
       "completion_run": 45314310974
+    },
+    {
+      "slug": "webapp-omzetheatmap-weekdag-tijdvak",
+      "includes_news": true,
+      "approved_candidate": "9c8dc5891ae9872d83364ae8ab443a2001ae1fbb",
+      "approved_fingerprint": "bcf17938cc4b1c071b49eccc16cf7f8f4a7a79dafc7e4db9251d1fe17a4b5dea",
+      "source_app_commit": "e47e40c1b0be408e05401bafe414e8a274d2c9ca",
+      "website_commit": "643a5c3f2d89c98f0329f526681ab3a42fc97d1c",
+      "upload_run": 46560118757,
+      "verified_deployment_run": 46560118757,
+      "verified_at": "2026-12-01T03:55:07+01:00",
+      "news_urls": [
+        "https://opticore-insights.nl/nieuws/webapp-omzetheatmap-weekdag-tijdvak/",
+        "https://opticore-insights.nl/en/news/revenue-heatmap-weekday-time-slot/",
+        "https://opticore-insights.nl/de/neuigkeiten/umsatz-heatmap-wochentag-zeitfenster/",
+        "https://opticore-insights.nl/fr/actualites/carte-chiffre-affaires-jour-creneau/"
+      ],
+      "demo_urls": [
+        "https://opticore-insights.nl/demo/modulaire-webapp/",
+        "https://opticore-insights.nl/en/demo/modular-webapp/",
+        "https://opticore-insights.nl/de/demo/modulare-webapp/",
+        "https://opticore-insights.nl/fr/demo/application-web-modulaire/"
+      ],
+      "verified_images": 96,
+      "scope": "Approved revenue heatmap demo and practical article in four languages; corrected annual forecast navigation instructions and added the reviewed gallery. All 24 live article layouts, all article images and four demo editions verified. Other app parity work remains separate."
     }
   ],
   "pending_webapp_corrections": [
@@ -350,8 +375,11 @@
         "fr"
       ],
       "finding": "Existing article instructs readers to click a forecast year to open Forecasting and adjust growth. Approved demo now opens that year in Exploitatie. Prepare a four-language correction through a new dashboard concept, preserving the existing publication date and URL.",
-      "publication_status": "requires_new_dashboard_review",
-      "related_release": "webapp-jaarprognose-demo-aansluiting-20261123"
+      "publication_status": "resolved",
+      "related_release": "webapp-jaarprognose-demo-aansluiting-20261123",
+      "resolved_at": "2026-12-01T03:55:07+01:00",
+      "resolved_by_concept": "webapp-omzetheatmap-weekdag-tijdvak",
+      "resolution": "Approved four-language correction now points year cards to the year operating breakdown and the menu to Forecasting; existing dates and URLs preserved."
     }
   ]
 }

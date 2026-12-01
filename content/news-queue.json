@@ -54,17 +54,20 @@
     },
     {
       "slug": "webapp-omzetheatmap-weekdag-tijdvak",
-      "status": "concept",
+      "status": "published",
       "earliest_publication": "2026-11-30",
       "title": "Op welke dagen en tijden komt je omzet binnen?",
       "source_commit": "e47e40c1b0be408e05401bafe414e8a274d2c9ca",
       "source_release": "Existing owner-app revenue heatmap; explain its use and extend the public fictional demo. Do not describe it as a new owner-app release this week.",
       "dashboard_id": "webapp-omzetheatmap-weekdag-tijdvak",
-      "remaining_work": [
-        "Explicit dashboard approval",
-        "Exact-candidate publication with the reviewed date step",
-        "Successful website deployment and live verification in all languages"
-      ]
+      "remaining_work": [],
+      "published_urls": [
+        "https://opticore-insights.nl/nieuws/webapp-omzetheatmap-weekdag-tijdvak/",
+        "https://opticore-insights.nl/en/news/revenue-heatmap-weekday-time-slot/",
+        "https://opticore-insights.nl/de/neuigkeiten/umsatz-heatmap-wochentag-zeitfenster/",
+        "https://opticore-insights.nl/fr/actualites/carte-chiffre-affaires-jour-creneau/"
+      ],
+      "verified_at": "2026-12-01T03:55:07+01:00"
     }
   ]
 }
