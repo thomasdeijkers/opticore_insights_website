@@ -1,0 +1,38 @@
+name: Publish isolated comparison preview
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-comparison-preview.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: transip-production
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stage and validate the single encrypted page
+        run: |
+          mkdir -p .comparison-deploy
+          cp en/comparison/preview-11638885c178fc45/index.html .comparison-deploy/index.html
+          grep -q 'name="robots" content="noindex, nofollow, noarchive"' .comparison-deploy/index.html
+          grep -q 'AES-GCM' .comparison-deploy/index.html
+          if grep -Eq 'LFC-ECL-006-01|Smartlife Domotica|Le Foyer Connect' .comparison-deploy/index.html; then exit 1; fi
+      - name: Upload only the preview directory without deleting files
+        uses: wlixcc/SFTP-Deploy-Action@v1.2.6
+        with:
+          server: ${{ secrets.TRANSIP_SFTP_HOST }}
+          username: ${{ secrets.TRANSIP_SFTP_USERNAME }}
+          password: ${{ secrets.TRANSIP_SFTP_PASSWORD }}
+          port: ${{ secrets.TRANSIP_SFTP_PORT }}
+          local_path: ./.comparison-deploy/*
+          remote_path: ${{ secrets.TRANSIP_SFTP_TARGET }}/en/comparison/preview-11638885c178fc45/
+          sftp_only: false
+          delete_remote_files: false
+      - name: Verify the exact deployed content
+        run: |
+          curl --retry 5 --retry-all-errors --retry-delay 4 --max-time 20 -fsSL 'https://opticore-insights.nl/en/comparison/preview-11638885c178fc45/' -o /tmp/live-preview.html
+          cmp .comparison-deploy/index.html /tmp/live-preview.html
