@@ -1,4 +1,444 @@
 {
+  "Retouraanvraag onduidelijk? Vraag eerst de klant om uitleg": {
+    "en": "Unclear return request? Ask the customer for details first",
+    "de": "Unklare Rücksendeanfrage? Fragen Sie zuerst beim Kunden nach",
+    "fr": "Demande de retour imprécise ? Demandez des précisions au client"
+  },
+  "Niet iedere retouraanvraag is meteen te beoordelen. In de WebApp kun je de klant eerst een vraag stellen. De aanvraag komt dan apart bij Wacht op antwoord, zonder dat je al goedkeurt of afwijst.": {
+    "en": "Not every return request can be assessed straight away. In the WebApp, you can ask the customer a question first. The request then moves to Awaiting reply, without approval or rejection.",
+    "de": "Nicht jede Rücksendeanfrage lässt sich sofort beurteilen. In der WebApp können Sie dem Kunden zunächst eine Frage stellen. Die Anfrage erscheint dann separat unter Antwort ausstehend, ohne bereits genehmigt oder abgelehnt zu sein.",
+    "fr": "Toutes les demandes de retour ne peuvent pas être évaluées immédiatement. Dans la WebApp, vous pouvez d’abord poser une question au client. La demande passe alors dans En attente de réponse, sans être acceptée ni refusée."
+  },
+  "Bekijk hoe je een retouraanvraag verduidelijkt met een klantbericht en een aparte wachtrij. De WebApp-demo gebruikt fictieve gegevens en verstuurt niets.": {
+    "en": "See how a customer message and a separate waiting list help clarify a return request. The WebApp demo uses fictional data and sends nothing.",
+    "de": "Erfahren Sie, wie eine Kundennachricht und eine separate Warteliste Rücksendeanfragen klären. Die WebApp-Demo nutzt fiktive Daten und versendet nichts.",
+    "fr": "Découvrez comment un message client et une liste d’attente distincte permettent de clarifier un retour. La démo WebApp utilise des données fictives et n’envoie rien."
+  },
+  "Een vraag stellen is nog geen beslissing": {
+    "en": "A question is not a decision",
+    "de": "Eine Rückfrage ist noch keine Entscheidung",
+    "fr": "Une question ne constitue pas une décision"
+  },
+  "Een klant meldt bijvoorbeeld dat een koptelefoon aan één kant geen geluid geeft. Je wilt eerst weten met welke aansluiting het product is geprobeerd. Open de retouraanvraag en schrijf die vraag in Toelichting voor de klant. Met Klant mailen vraag je om uitleg zonder de aanvraag goed te keuren, af te wijzen of als ontvangen te registreren.": {
+    "en": "For example, a customer reports that one side of a pair of headphones has no sound. First, you want to know which connection they tried. Open the return request and write your question in Explanation for the customer. Email customer lets you ask for details without approving, rejecting or marking the return as received.",
+    "de": "Ein Kunde meldet beispielsweise, dass ein Kopfhörer auf einer Seite keinen Ton wiedergibt. Zunächst möchten Sie wissen, welcher Anschluss ausprobiert wurde. Öffnen Sie die Rücksendeanfrage und schreiben Sie Ihre Frage in Erläuterung für den Kunden. Mit Kunden per E-Mail kontaktieren fragen Sie nach, ohne die Anfrage zu genehmigen, abzulehnen oder als eingegangen zu erfassen.",
+    "fr": "Un client signale par exemple qu’un casque ne produit du son que d’un côté. Vous souhaitez d’abord savoir quel branchement a été essayé. Ouvrez la demande et saisissez votre question dans Explication destinée au client. Le bouton Contacter le client par e-mail permet de demander des précisions sans accepter, refuser ni enregistrer la réception du retour."
+  },
+  "De interne notitie staat los van de toelichting voor de klant. Gebruik de notitie voor je eigen beoordeling en schrijf in het klantveld alleen tekst die de klant mag ontvangen. Een leeg klantbericht wordt tegengehouden.": {
+    "en": "The internal note is separate from the customer explanation. Use the note for your own assessment, and put only text intended for the customer in the customer field. An empty customer message is blocked.",
+    "de": "Die interne Notiz ist von der Erläuterung für den Kunden getrennt. Nutzen Sie die Notiz für Ihre eigene Beurteilung und tragen Sie im Kundenfeld nur Text ein, den der Kunde erhalten darf. Leere Kundennachrichten werden nicht zugelassen.",
+    "fr": "La note interne est distincte de l’explication destinée au client. Utilisez-la pour votre évaluation et ne saisissez dans le champ client que le texte qui lui est destiné. Un message client vide est bloqué."
+  },
+  "Wachten zichtbaar houden": {
+    "en": "Keep waiting requests visible",
+    "de": "Ausstehende Antworten im Blick behalten",
+    "fr": "Garder les demandes en attente visibles"
+  },
+  "Na het klantbericht verhuist de aanvraag naar Wacht op antwoord. De teller bij Te beoordelen loopt terug en de wachtlijst krijgt er een aanvraag bij. Zo blijven vragen die nog bij de klant liggen apart van aanvragen waarop je meteen kunt beslissen. De oorspronkelijke aanvraag, reden en eerdere voorbeeldberichten blijven bij elkaar.": {
+    "en": "After the customer message, the request moves to Awaiting reply. The To review counter decreases and the waiting list gains a request. Questions still with the customer stay separate from requests you can decide on immediately. The original request, reason and earlier example messages remain together.",
+    "de": "Nach der Kundennachricht wechselt die Anfrage zu Antwort ausstehend. Der Zähler unter Zu prüfen sinkt, und die Warteliste erhält eine weitere Anfrage. So bleiben Rückfragen beim Kunden von sofort entscheidbaren Anfragen getrennt. Die ursprüngliche Anfrage, der Grund und frühere Beispielnachrichten bleiben zusammen.",
+    "fr": "Après le message client, la demande passe dans En attente de réponse. Le compteur À évaluer diminue et la liste d’attente reçoit une demande supplémentaire. Les questions en cours chez le client restent ainsi séparées des demandes sur lesquelles vous pouvez statuer immédiatement. La demande initiale, son motif et les précédents messages d’exemple restent regroupés."
+  },
+  "Een bericht aan de klant maakt nog geen retourlabel en voert geen terugbetaling uit. Goedkeuren, afwijzen en annuleren blijven afzonderlijke keuzes. Bij goedkeuren controleer je eerst wie de retourzending betaalt; de fysieke ontvangst en inspectie horen bij de volgende stap.": {
+    "en": "A customer message does not create a return label or issue a refund. Approval, rejection and cancellation remain separate choices. Before approval, check who pays for return shipping; physical receipt and inspection belong to the next step.",
+    "de": "Eine Kundennachricht erzeugt weder ein Rücksendeetikett noch eine Erstattung. Genehmigung, Ablehnung und Stornierung bleiben separate Entscheidungen. Prüfen Sie vor der Genehmigung, wer die Rücksendung bezahlt; Eingang und Prüfung der Ware folgen im nächsten Schritt.",
+    "fr": "Un message client ne crée pas d’étiquette de retour et ne déclenche aucun remboursement. L’acceptation, le refus et l’annulation restent des choix distincts. Avant d’accepter, vérifiez qui prend en charge les frais de retour ; la réception physique et l’inspection constituent l’étape suivante."
+  },
+  "Zelf proberen met fictieve aanvragen": {
+    "en": "Try it with fictional requests",
+    "de": "Mit fiktiven Anfragen ausprobieren",
+    "fr": "Essayer avec des demandes fictives"
+  },
+  "Open Retouren in de demo en kies Retouraanvragen. Klap een aanvraag open, vul een klantbericht in en probeer de aparte wachtlijst. Alle handelingen blijven in je browser: er worden geen echte e-mails, labels of terugbetalingen aangemaakt. Reset de demo om opnieuw te beginnen.": {
+    "en": "Open Returns in the demo and select Return requests. Expand a request, enter a customer message and try the separate waiting list. All actions stay in your browser: no real emails, labels or refunds are created. Reset the demo to start again.",
+    "de": "Öffnen Sie in der Demo Rücksendungen und wählen Sie Rücksendeanfragen. Klappen Sie eine Anfrage auf, geben Sie eine Kundennachricht ein und testen Sie die separate Warteliste. Alle Aktionen bleiben in Ihrem Browser: Es werden keine echten E-Mails, Etiketten oder Erstattungen erstellt. Setzen Sie die Demo zurück, um neu zu beginnen.",
+    "fr": "Ouvrez Retours dans la démo et choisissez Demandes de retour. Développez une demande, saisissez un message client et essayez la liste d’attente distincte. Toutes les actions restent dans votre navigateur : aucun e-mail réel, aucune étiquette ni aucun remboursement ne sont créés. Réinitialisez la démo pour recommencer."
+  },
+  "Dit praktijkvoorbeeld laat een bestaande werkwijze van onze eigen WebApp zien. Retourverwerking is maatwerk: de inrichting, kanalen en vervolgstappen spreken we per klant af. Het voorbeeld is beschikbaar in Nederlands, Engels, Duits en Frans, met beelden voor telefoon, tablet en desktop.": {
+    "en": "This practical example shows an existing workflow in our own WebApp. Return handling is custom work: setup, channels and subsequent steps are agreed with each customer. The example is available in Dutch, English, German and French, with phone, tablet and desktop screenshots.",
+    "de": "Dieses Praxisbeispiel zeigt einen bestehenden Ablauf unserer eigenen WebApp. Die Retourenbearbeitung ist individuell: Einrichtung, Kanäle und Folgeschritte werden je Kunde vereinbart. Das Beispiel ist auf Niederländisch, Englisch, Deutsch und Französisch mit Ansichten für Smartphone, Tablet und Desktop verfügbar.",
+    "fr": "Cet exemple pratique présente un processus existant de notre propre WebApp. La gestion des retours est réalisée sur mesure : la configuration, les canaux et les étapes suivantes sont définis avec chaque client. L’exemple est disponible en néerlandais, anglais, allemand et français, avec des captures pour téléphone, tablette et ordinateur."
+  },
+  "Retouraanvragen beoordelen": {
+    "en": "Review return requests",
+    "de": "Rücksendeanfragen prüfen",
+    "fr": "Évaluer les demandes de retour"
+  },
+  "Aanvraag en interne beoordeling": {
+    "en": "Request and internal assessment",
+    "de": "Anfrage und interne Beurteilung",
+    "fr": "Demande et évaluation interne"
+  },
+  "Toelichting voor de klant": {
+    "en": "Explanation for the customer",
+    "de": "Erläuterung für den Kunden",
+    "fr": "Explication destinée au client"
+  },
+  "Wacht op antwoord van de klant": {
+    "en": "Awaiting the customer’s reply",
+    "de": "Antwort des Kunden ausstehend",
+    "fr": "En attente de la réponse du client"
+  },
+  "0 foto’s": {
+    "en": "0 photos",
+    "de": "0 Fotos",
+    "fr": "0 photo"
+  },
+  "28 november 2026": {
+    "en": "28 November 2026",
+    "de": "28. November 2026",
+    "fr": "28 novembre 2026"
+  },
+  "7 december 2026": {
+    "en": "7 December 2026",
+    "de": "7. Dezember 2026",
+    "fr": "7 décembre 2026"
+  },
+  "Aangemeld": {
+    "en": "Submitted",
+    "de": "Angemeldet",
+    "fr": "Demande envoyée"
+  },
+  "Aangemeld 7 december 2026": {
+    "en": "Submitted 7 December 2026",
+    "de": "Angemeldet am 7. Dezember 2026",
+    "fr": "Demande envoyée le 7 décembre 2026"
+  },
+  "Aanvraag annuleren": {
+    "en": "Cancel request",
+    "de": "Anfrage stornieren",
+    "fr": "Annuler la demande"
+  },
+  "Alleen de uitleg die de klant mag ontvangen": {
+    "en": "Only the explanation intended for the customer",
+    "de": "Nur die für den Kunden bestimmte Erläuterung",
+    "fr": "Uniquement l’explication destinée au client"
+  },
+  "Antwoorden en foto’s": {
+    "en": "Answers and photos",
+    "de": "Antworten und Fotos",
+    "fr": "Réponses et photos"
+  },
+  "Beoordeling en bericht aan klant": {
+    "en": "Assessment and customer message",
+    "de": "Beurteilung und Kundennachricht",
+    "fr": "Évaluation et message client"
+  },
+  "Besteldatum": {
+    "en": "Order date",
+    "de": "Bestelldatum",
+    "fr": "Date de commande"
+  },
+  "Contactadres: __I18N_2__": {
+    "en": "Contact address: __I18N_2__",
+    "de": "Kontaktadresse: __I18N_2__",
+    "fr": "Adresse de contact : __I18N_2__"
+  },
+  "Controleer eerst welke aansluiting is gebruikt.": {
+    "en": "First check which connection was used.",
+    "de": "Prüfen Sie zunächst, welcher Anschluss verwendet wurde.",
+    "fr": "Vérifiez d’abord quel branchement a été utilisé."
+  },
+  "De koptelefoon geeft aan één kant geen geluid.": {
+    "en": "One side of the headphones has no sound.",
+    "de": "Der Kopfhörer gibt auf einer Seite keinen Ton wieder.",
+    "fr": "Le casque ne produit du son que d’un côté."
+  },
+  "De lader werkt niet met mijn telefoon.": {
+    "en": "The charger does not work with my phone.",
+    "de": "Das Ladegerät funktioniert nicht mit meinem Telefon.",
+    "fr": "Le chargeur ne fonctionne pas avec mon téléphone."
+  },
+  "De toelichting mag maximaal 4000 tekens bevatten.": {
+    "en": "The explanation may contain at most 4000 characters.",
+    "de": "Die Erläuterung darf höchstens 4000 Zeichen enthalten.",
+    "fr": "L’explication ne doit pas dépasser 4000 caractères."
+  },
+  "E-mailafhandeling": {
+    "en": "Email handling",
+    "de": "E-Mail-Abwicklung",
+    "fr": "Gestion des e-mails"
+  },
+  "Fase 1 · aanvragen behandelen": {
+    "en": "Stage 1 · handle requests",
+    "de": "Phase 1 · Anfragen bearbeiten",
+    "fr": "Étape 1 · traiter les demandes"
+  },
+  "Fictieve aanvragen. Alle handelingen blijven in deze browser. Er worden geen e-mails, labels of terugbetalingen aangemaakt.": {
+    "en": "Fictional requests. All actions stay in this browser. No emails, labels or refunds are created.",
+    "de": "Fiktive Anfragen. Alle Aktionen bleiben in diesem Browser. Es werden keine E-Mails, Etiketten oder Erstattungen erstellt.",
+    "fr": "Demandes fictives. Toutes les actions restent dans ce navigateur. Aucun e-mail, aucune étiquette ni aucun remboursement ne sont créés."
+  },
+  "Geannuleerd": {
+    "en": "Cancelled",
+    "de": "Storniert",
+    "fr": "Annulée"
+  },
+  "Geen aanvragen die wachten op een antwoord.": {
+    "en": "No requests awaiting a reply.",
+    "de": "Keine Anfragen mit ausstehender Antwort.",
+    "fr": "Aucune demande en attente de réponse."
+  },
+  "Geen aanvragen om te beoordelen.": {
+    "en": "No requests to review.",
+    "de": "Keine Anfragen zu prüfen.",
+    "fr": "Aucune demande à évaluer."
+  },
+  "Geen bruikbaar fictief contactadres.": {
+    "en": "No usable fictional contact address.",
+    "de": "Keine verwendbare fiktive Kontaktadresse.",
+    "fr": "Aucune adresse de contact fictive utilisable."
+  },
+  "Geen voorbeeldberichten.": {
+    "en": "No example messages.",
+    "de": "Keine Beispielnachrichten.",
+    "fr": "Aucun message d’exemple."
+  },
+  "Geraadpleegd 7 december 2026": {
+    "en": "Checked 7 December 2026",
+    "de": "Abgerufen am 7. Dezember 2026",
+    "fr": "Consulté le 7 décembre 2026"
+  },
+  "Gewenst": {
+    "en": "Requested",
+    "de": "Gewünscht",
+    "fr": "Souhait"
+  },
+  "Gewenst:": {
+    "en": "Requested:",
+    "de": "Gewünscht:",
+    "fr": "Souhait :"
+  },
+  "Gratis retour": {
+    "en": "Free return",
+    "de": "Kostenlose Rücksendung",
+    "fr": "Retour gratuit"
+  },
+  "Het product past niet bij mijn gebruik.": {
+    "en": "The product does not suit my needs.",
+    "de": "Das Produkt passt nicht zu meinem Bedarf.",
+    "fr": "Le produit ne correspond pas à mon utilisation."
+  },
+  "In behandeling en afgerond": {
+    "en": "In progress and completed",
+    "de": "In Bearbeitung und abgeschlossen",
+    "fr": "En cours et terminées"
+  },
+  "Interne notitie (optioneel)": {
+    "en": "Internal note (optional)",
+    "de": "Interne Notiz (optional)",
+    "fr": "Note interne (facultative)"
+  },
+  "Kies wie de retourzending betaalt voordat je goedkeurt.": {
+    "en": "Choose who pays for return shipping before approving.",
+    "de": "Wählen Sie vor der Genehmigung aus, wer die Rücksendung bezahlt.",
+    "fr": "Choisissez qui paie les frais de retour avant d’accepter."
+  },
+  "Klant betaalt": {
+    "en": "Customer pays",
+    "de": "Kunde bezahlt",
+    "fr": "Frais à la charge du client"
+  },
+  "Klant informeren bij afwijzen of annuleren": {
+    "en": "Notify customer on rejection or cancellation",
+    "de": "Kunden bei Ablehnung oder Stornierung informieren",
+    "fr": "Informer le client en cas de refus ou d’annulation"
+  },
+  "Klant mailen": {
+    "en": "Email customer",
+    "de": "Kunden per E-Mail kontaktieren",
+    "fr": "Contacter le client par e-mail"
+  },
+  "Met welke kabel heb je de lader geprobeerd?": {
+    "en": "Which cable did you try with the charger?",
+    "de": "Mit welchem Kabel haben Sie das Ladegerät ausprobiert?",
+    "fr": "Avec quel câble avez-vous essayé le chargeur ?"
+  },
+  "Naar retourverwerking →": {
+    "en": "Go to return processing →",
+    "de": "Zur Retourenbearbeitung →",
+    "fr": "Passer au traitement des retours →"
+  },
+  "Nog te kiezen": {
+    "en": "Not selected yet",
+    "de": "Noch auszuwählen",
+    "fr": "À choisir"
+  },
+  "Order __I18N_3__": {
+    "en": "Order __I18N_3__",
+    "de": "Bestellung __I18N_3__",
+    "fr": "Commande __I18N_3__"
+  },
+  "Producthulp bekijken": {
+    "en": "View product help",
+    "de": "Produkthilfe ansehen",
+    "fr": "Voir l’aide produit"
+  },
+  "Retouraanvragen": {
+    "en": "Return requests",
+    "de": "Rücksendeanfragen",
+    "fr": "Demandes de retour"
+  },
+  "Retourkosten": {
+    "en": "Return shipping costs",
+    "de": "Rücksendekosten",
+    "fr": "Frais de retour"
+  },
+  "Terugbetaling": {
+    "en": "Refund",
+    "de": "Erstattung",
+    "fr": "Remboursement"
+  },
+  "Toelichting voor de klant (komt in de e-mail)": {
+    "en": "Explanation for the customer (included in the email)",
+    "de": "Erläuterung für den Kunden (wird in die E-Mail übernommen)",
+    "fr": "Explication destinée au client (incluse dans l’e-mail)"
+  },
+  "Voorbeeldbericht opgeslagen. Er is niets verstuurd. De aanvraag wacht op antwoord.": {
+    "en": "Example message saved. Nothing was sent. The request is awaiting a reply.",
+    "de": "Beispielnachricht gespeichert. Es wurde nichts versendet. Die Anfrage wartet auf eine Antwort.",
+    "fr": "Message d’exemple enregistré. Rien n’a été envoyé. La demande est en attente de réponse."
+  },
+  "Voorbeeldberichten": {
+    "en": "Example messages",
+    "de": "Beispielnachrichten",
+    "fr": "Messages d’exemple"
+  },
+  "Voorbeeldbeslissing opgeslagen. Geen label, terugbetaling of extern bericht aangemaakt.": {
+    "en": "Example decision saved. No label, refund or external message created.",
+    "de": "Beispielentscheidung gespeichert. Kein Etikett, keine Erstattung und keine externe Nachricht erstellt.",
+    "fr": "Décision d’exemple enregistrée. Aucune étiquette, aucun remboursement ni aucun message externe créés."
+  },
+  "Vul de toelichting voor de klant in.": {
+    "en": "Enter the explanation for the customer.",
+    "de": "Geben Sie die Erläuterung für den Kunden ein.",
+    "fr": "Saisissez l’explication destinée au client."
+  },
+  "Vul de toelichting voor de klant in. Interne notities worden niet meegestuurd.": {
+    "en": "Enter the explanation for the customer. Internal notes are not included.",
+    "de": "Geben Sie die Erläuterung für den Kunden ein. Interne Notizen werden nicht mitgesendet.",
+    "fr": "Saisissez l’explication destinée au client. Les notes internes ne sont pas incluses."
+  },
+  "Wacht op antwoord": {
+    "en": "Awaiting reply",
+    "de": "Antwort ausstehend",
+    "fr": "En attente de réponse"
+  },
+  "Wacht op toelichting over de kabel.": {
+    "en": "Awaiting details about the cable.",
+    "de": "Erläuterung zum Kabel ausstehend.",
+    "fr": "En attente de précisions sur le câble."
+  },
+  "__I18N_7__ · 1 stuk(s)": {
+    "en": "__I18N_7__ · 1 item",
+    "de": "__I18N_7__ · 1 Stück",
+    "fr": "__I18N_7__ · 1 article"
+  },
+  "awaiting_reply": {
+    "en": "awaiting_reply",
+    "de": "awaiting_reply",
+    "fr": "awaiting_reply"
+  },
+  "cancelled": {
+    "en": "cancelled",
+    "de": "cancelled",
+    "fr": "cancelled"
+  },
+  "contact": {
+    "en": "contact",
+    "de": "contact",
+    "fr": "contact"
+  },
+  "free": {
+    "en": "free",
+    "de": "free",
+    "fr": "free"
+  },
+  "paid": {
+    "en": "paid",
+    "de": "paid",
+    "fr": "paid"
+  },
+  "requests": {
+    "en": "requests",
+    "de": "requests",
+    "fr": "requests"
+  },
+  "review": {
+    "en": "review",
+    "de": "review",
+    "fr": "review"
+  },
+  "submitted": {
+    "en": "submitted",
+    "de": "submitted",
+    "fr": "submitted"
+  },
+  "waiting": {
+    "en": "waiting",
+    "de": "waiting",
+    "fr": "waiting"
+  },
+  "koper91@example.test": {
+    "en": "koper91@example.test",
+    "de": "koper91@example.test",
+    "fr": "koper91@example.test"
+  },
+  "koper92@example.test": {
+    "en": "koper92@example.test",
+    "de": "koper92@example.test",
+    "fr": "koper92@example.test"
+  },
+  "koper93@example.test": {
+    "en": "koper93@example.test",
+    "de": "koper93@example.test",
+    "fr": "koper93@example.test"
+  },
+  "Vergroot: Retouraanvragen beoordelen": {
+    "en": "Enlarge: Review return requests",
+    "de": "Vergrößern: Rücksendeanfragen prüfen",
+    "fr": "Agrandir : Évaluer les demandes de retour"
+  },
+  "Retouraanvragen beoordelen — darkmode met fictieve gegevens.": {
+    "en": "Review return requests — dark mode with fictional data.",
+    "de": "Rücksendeanfragen prüfen — Dunkelmodus mit fiktiven Daten.",
+    "fr": "Évaluer les demandes de retour — mode sombre avec des données fictives."
+  },
+  "Vergroot: Aanvraag en interne beoordeling": {
+    "en": "Enlarge: Request and internal assessment",
+    "de": "Vergrößern: Anfrage und interne Beurteilung",
+    "fr": "Agrandir : Demande et évaluation interne"
+  },
+  "Aanvraag en interne beoordeling — darkmode met fictieve gegevens.": {
+    "en": "Request and internal assessment — dark mode with fictional data.",
+    "de": "Anfrage und interne Beurteilung — Dunkelmodus mit fiktiven Daten.",
+    "fr": "Demande et évaluation interne — mode sombre avec des données fictives."
+  },
+  "Vergroot: Toelichting voor de klant": {
+    "en": "Enlarge: Explanation for the customer",
+    "de": "Vergrößern: Erläuterung für den Kunden",
+    "fr": "Agrandir : Explication destinée au client"
+  },
+  "Toelichting voor de klant — darkmode met fictieve gegevens.": {
+    "en": "Explanation for the customer — dark mode with fictional data.",
+    "de": "Erläuterung für den Kunden — Dunkelmodus mit fiktiven Daten.",
+    "fr": "Explication destinée au client — mode sombre avec des données fictives."
+  },
+  "Vergroot: Wacht op antwoord van de klant": {
+    "en": "Enlarge: Awaiting the customer’s reply",
+    "de": "Vergrößern: Antwort des Kunden ausstehend",
+    "fr": "Agrandir : En attente de la réponse du client"
+  },
+  "Wacht op antwoord van de klant — darkmode met fictieve gegevens.": {
+    "en": "Awaiting the customer’s reply — dark mode with fictional data.",
+    "de": "Antwort des Kunden ausstehend — Dunkelmodus mit fiktiven Daten.",
+    "fr": "En attente de la réponse du client — mode sombre avec des données fictives."
+  },
+  "Retouraanvraag onduidelijk? Vraag eerst de klant om uitleg | OptiCore Insights": {
+    "en": "Unclear return request? Ask the customer for details first | OptiCore Insights",
+    "de": "Unklare Rücksendeanfrage? Fragen Sie zuerst beim Kunden nach | OptiCore Insights",
+    "fr": "Demande de retour imprécise ? Demandez des précisions au client | OptiCore Insights"
+  },
   "1 december 2026": {"en": "1 December 2026", "de": "1. Dezember 2026", "fr": "1 décembre 2026"},
   "16 november 2026": {"en": "16 November 2026", "de": "16. November 2026", "fr": "16 novembre 2026"},
   "Omzet en bedrijfsresultaat samen bekijken in je jaarverwachting | OptiCore Insights": {"en": "Compare revenue and operating profit in your annual forecast | OptiCore Insights", "de": "Umsatz und Betriebsergebnis in der Jahresprognose gemeinsam betrachten | OptiCore Insights", "fr": "Comparer le chiffre d’affaires et le résultat d’exploitation dans vos prévisions annuelles | OptiCore Insights"},

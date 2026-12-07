@@ -1,0 +1,18 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const D=require('../assets/js/marketplace-demo-data.js'),context={window:{}};
+vm.runInNewContext(fs.readFileSync(require.resolve('../assets/js/demo-return-review.js'),'utf8'),context);
+const R=context.window.DemoReturnReview,s=D.createState(),m=R.ensure(s),stock=s.products.map(p=>p.stock),historical=D.totals(s,12).revenue;
+assert.equal(m.rows.filter(r=>r.status==='submitted').length,2);
+assert.throws(()=>R.apply(s,'DEMO-R-91','contact',{message:''}),/toelichting/);
+R.apply(s,'DEMO-R-91','contact',{message:'Welke aansluiting heb je geprobeerd?',note:'GEHEIME INTERNE NOTITIE'});
+assert.equal(m.rows[0].status,'awaiting_reply');assert.equal(m.tab,'waiting');assert.equal(s.returns.length,2);
+assert(!m.rows[0].sent.join().includes('GEHEIME'));assert.equal(R.apply(s,'DEMO-R-91','contact',{message:'Welke aansluiting heb je geprobeerd?'}),false);
+assert.throws(()=>R.apply(s,'DEMO-R-91','approved'),/betaalt/);
+m.rows[0].cost='free';R.apply(s,'DEMO-R-91','approved');assert.equal(s.returns.length,3);assert.equal(R.apply(s,'DEMO-R-91','approved'),false);
+assert.throws(()=>R.apply(s,'DEMO-R-93','rejected',{notify:true,message:''}),/toelichting/);
+R.apply(s,'DEMO-R-93','rejected',{notify:true,message:'Voorbeeldtoelichting voor de klant.'});assert.equal(s.returns.length,3);
+R.apply(s,'DEMO-R-92','cancelled',{notify:false});assert.equal(m.rows[1].status,'cancelled');assert.equal(m.rows[1].sent.length,0);assert.equal(s.returns.length,3);
+assert.deepEqual(s.products.map(p=>p.stock),stock);assert.equal(D.totals(s,12).revenue,historical);
+assert.equal(R.ensure(D.createState()).rows[0].status,'submitted');
+assert(!/\b(fetch|XMLHttpRequest|sendBeacon)\s*\(/.test(fs.readFileSync(require.resolve('../assets/js/demo-return-review.js'),'utf8')));
+console.log('PASS return review: separate waiting state, empty-message/cost guards, internal note separation, idempotent decisions, unchanged stock/revenue, reset and no external transport.');

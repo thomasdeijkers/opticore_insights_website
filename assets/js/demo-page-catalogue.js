@@ -400,6 +400,7 @@ window.DemoPageCatalogue = {
           "id": "processing",
           "label": "Verwerken"
         },
+        {"id":"requests","label":"Retouraanvragen"},
         {
           "id": "month",
           "label": "Per maand"
