@@ -71,17 +71,20 @@
     },
     {
       "slug": "webapp-retouraanvraag-klantbericht-wachtrij",
-      "status": "concept",
+      "status": "published",
       "earliest_publication": "2026-12-07",
       "title": "Retouraanvraag onduidelijk? Vraag eerst de klant om uitleg",
       "source_commit": "044112e75be9069208bfc538dfbc4fa388b40020",
       "source_release": "Existing customer-contact and awaiting-reply return workflow, released before this review; practical explanation.",
       "dashboard_id": "webapp-retouraanvraag-klantbericht-wachtrij",
-      "remaining_work": [
-        "Explicit dashboard approval",
-        "Exact approved candidate release including reviewed new-article date step",
-        "Successful deployment and four-language live verification"
-      ]
+      "remaining_work": [],
+      "published_urls": [
+        "https://opticore-insights.nl/nieuws/webapp-retouraanvraag-klantbericht-wachtrij/",
+        "https://opticore-insights.nl/en/news/return-request-customer-message-waiting-list/",
+        "https://opticore-insights.nl/de/neuigkeiten/ruecksendeanfrage-kundennachricht-warteliste/",
+        "https://opticore-insights.nl/fr/actualites/demande-retour-message-client-attente/"
+      ],
+      "verified_at": "2026-12-08T03:55:51+01:00"
     }
   ]
 }

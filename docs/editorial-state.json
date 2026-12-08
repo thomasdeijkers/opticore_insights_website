@@ -361,6 +361,32 @@
       ],
       "verified_images": 96,
       "scope": "Approved revenue heatmap demo and practical article in four languages; corrected annual forecast navigation instructions and added the reviewed gallery. All 24 live article layouts, all article images and four demo editions verified. Other app parity work remains separate."
+    },
+    {
+      "slug": "webapp-retouraanvraag-klantbericht-wachtrij",
+      "includes_news": true,
+      "approved_candidate": "a98b2667f9130b5005191dc03ddaaf082e21291f",
+      "approved_base": "d8a02236004b519e01f6bf6f377b035367eaaa9a",
+      "approved_fingerprint": "87a598ac0738f171be9f56fff7317b855d90a682afa01495ebd7d28f2ded9250",
+      "source_app_commit": "044112e75be9069208bfc538dfbc4fa388b40020",
+      "website_commit": "ba563d5023be8226293de791bc9c7393bb473718",
+      "upload_run": 47970901656,
+      "verified_at": "2026-12-08T03:55:51+01:00",
+      "news_urls": [
+        "https://opticore-insights.nl/nieuws/webapp-retouraanvraag-klantbericht-wachtrij/",
+        "https://opticore-insights.nl/en/news/return-request-customer-message-waiting-list/",
+        "https://opticore-insights.nl/de/neuigkeiten/ruecksendeanfrage-kundennachricht-warteliste/",
+        "https://opticore-insights.nl/fr/actualites/demande-retour-message-client-attente/"
+      ],
+      "demo_urls": [
+        "https://opticore-insights.nl/demo/modulaire-webapp/",
+        "https://opticore-insights.nl/en/demo/modular-webapp/",
+        "https://opticore-insights.nl/de/demo/modulare-webapp/",
+        "https://opticore-insights.nl/fr/demo/application-web-modulaire/"
+      ],
+      "verified_images": 48,
+      "scope": "Approved return-request cards, separate review/awaiting-reply tabs, customer message without a decision, internal note separation and fictional decision guards. New practical article in four languages. Other returns, warehouse, purchasing, advertising and financial parity work remains separate.",
+      "verification": "Twelve local return workflow combinations and 1296 existing page/tab breadth checks passed. All twelve live article layouts, 48 screenshot variants, four demo editions, exact deployed source assets, localized feeds and sitemap verified. Approved article text and existing publication dates preserved. No production return actions or real emails/labels/refunds performed."
     }
   ],
   "pending_webapp_corrections": [
