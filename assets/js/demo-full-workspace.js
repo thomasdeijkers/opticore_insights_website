@@ -103,6 +103,7 @@
     return metrics([['Open orders',number(state().orders.filter(o=>o.status!=='Verzonden').length),'Eigen verkoopkanalen','cart','green'],['Te picken',number(state().orders.filter(o=>o.status==='Te picken').length),'Klaar voor het magazijn','box','orange'],['Verzonden',number(state().orders.filter(o=>o.status==='Verzonden').length),'Afgeronde voorbeeldorders','check']])+panel('Orderoverzicht',table(['Order / klant','Marketplace','Artikel','Totaal','Status / actie'],state().orders.filter(o=>(channel==='all'||o.channel===channel)&&(!query||[o.id,D.product(state(),o.sku).name,c.customers.find(k=>k.id===o.customer)?.name].join(' ').toLowerCase().includes(query.toLowerCase()))).map(o=>[esc(o.id)+'<small>'+esc(c.customers.find(k=>k.id===o.customer)?.name||'Voorbeeldkoper')+'</small>',brand(o.channel),productLink(D.product(state(),o.sku)),money(o.qty*o.unitPrice),badge(o.status,o.status==='Verzonden'?'good':'warning')+button('Orderdetail','order',o.id,'','cart')])));
   }
   function returnsPage(){
+    if(tab==='requests')return window.DemoReturnReview.view(state(),D);
     const list=state().returns.filter(r=>channel==='all'||r.channel===channel),total=D.totals(state(),period,channel);
     if(tab==='month')return panel('Retouren per maand',table(['Maand','Verkocht','Retouren','Retourpercentage'],D.months.map((m,i)=>{const t=D.totals(state(),1,channel,false,11-i);return [esc(m),number(t.qty),number(t.returned),pct(t.qty?t.returned/t.qty*100:0)];}).reverse()));
     if(tab==='articles'||tab==='costs')return panel(tab==='costs'?'Kosten per retourartikel':'Retouren per artikel',table(['Artikel','Retouren','Terugbetaalwaarde','Retourverzending'],products().map(p=>{const x=D.sales(state(),p,period,channel);return [productLink(p),number(x.returned),money(x.returned*p.historyPrice),money(x.returned*3.2)];})));
@@ -263,10 +264,11 @@
       const filterPages=['omzet','omzet-overzicht','omzet-artikelen','voorraad','magazijn-voorraad','voorraad-incourant','voorraad-overstock','artikeltrends','orders','klanten','inkoop','leveranciers','forecasting','publicaties','bol-afrekening','exploitatie','marketing','ads-engine','retouren','media','verbeteringen'];
       lastExport=[];const nativeMarketing=['marketing-agent','ads-engine','orders-pakken','wms'].includes(page);
       root.querySelector('.demo-heading').hidden=nativeMarketing;
-      node.innerHTML=(nativeMarketing||page==='bol-ranking'||page==='ranking-movers'?'':nav)+(!nativeMarketing&&filterPages.includes(page)&&!forecastYear?filters():'')+renderers[page]();
+      node.innerHTML=(nativeMarketing||page==='bol-ranking'||page==='ranking-movers'?'':nav)+(!nativeMarketing&&filterPages.includes(page)&&!forecastYear&&!(page==='retouren'&&tab==='requests')?filters():'')+renderers[page]();
       if(page==='wms')window.DemoWms.mount(node,{api:wmsApi(),D,state:state(),tab,refresh,navigate});
       if(page==='orders-pakken'){const picking=window.DemoPicklist.model(state(),client(),D);window.DemoPicklist.mount(node.querySelector('[data-warehouse-picklist]'),{...picking,tab:client().pickTab||tab,onTab:value=>client().pickTab=value});}
       window.DemoHeatmap?.mount(node);
+      window.DemoReturnReview?.mount(node,state(),D,refresh);
       const detailNodes=node.querySelectorAll('details');openDetails.forEach(i=>{if(detailNodes[i])detailNodes[i].open=true;});node.querySelectorAll('.picklist-item').forEach(row=>row.querySelector('.picklist-item-main')?.setAttribute('aria-expanded',String(row.querySelector('.picklist-item-description')?.open||false)));lastRendered=page+'|'+tab;
       const tools=root.querySelector('.workspace-heading-actions');tools.innerHTML=button('Excel / CSV export','export','','','download')+button('Reset filters','reset-filters','','is-orange','reset');
       tools.hidden=page==='dashboard';

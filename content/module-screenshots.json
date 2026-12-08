@@ -1,4 +1,47 @@
 {
+  "retourbeoordeling": [
+    {
+      "id": "aanvragen",
+      "title": "Retouraanvragen beoordelen",
+      "page": "retouren",
+      "tab": "requests",
+      "align": "start",
+      "focusOffset": 100,
+      "focus": ".demo-return-review"
+    },
+    {
+      "id": "beoordeling",
+      "title": "Aanvraag en interne beoordeling",
+      "expand": "[data-review-id=\"DEMO-R-91\"] .return-review-details > summary",
+      "focus": "[data-review-id=\"DEMO-R-91\"] .return-review-details",
+      "page": "retouren",
+      "tab": "requests",
+      "align": "start",
+      "focusOffset": 100,
+      "click": "[data-review-id=\"DEMO-R-91\"] > summary"
+    },
+    {
+      "id": "klantbericht",
+      "title": "Toelichting voor de klant",
+      "expand": "[data-review-id=\"DEMO-R-91\"] > summary",
+      "focus": "[data-review-id=\"DEMO-R-91\"] .return-decision-mail",
+      "page": "retouren",
+      "tab": "requests",
+      "align": "start",
+      "focusOffset": 100
+    },
+    {
+      "id": "wachten",
+      "title": "Wacht op antwoord van de klant",
+      "click": "[data-demo-return-tab=\"waiting\"]",
+      "expand": "[data-review-id=\"DEMO-R-93\"] > summary",
+      "focus": "#demo-return-waiting-panel",
+      "page": "retouren",
+      "tab": "requests",
+      "align": "start",
+      "focusOffset": 100
+    }
+  ],
   "omzetheatmap": [{"id": "gesloten", "title": "Heatmap openen op het dashboard", "page": "dashboard", "focus": ".demo-dashboard-heatmap", "align": "start", "focusOffset": 100}, {"id": "weekraster", "title": "Gemiddelde omzet per weekdag en tijdvak", "page": "dashboard", "expand": ".demo-dashboard-heatmap>summary", "focus": ".demo-dashboard-heatmap", "align": "start", "focusOffset": 100}, {"id": "kanalen", "title": "Omzet vergelijken per verkoopkanaal", "page": "dashboard", "focus": ".demo-dashboard-channels", "align": "start", "focusOffset": 100}, {"id": "maandoverzicht", "title": "Omzet bekijken per maand", "page": "omzet-overzicht", "tab": "overview"}],
   "jaarverwachting": [{"id": "jaarkaarten", "title": "Jaaromzet en EBIT per prognosejaar", "page": "dashboard", "focus": ".demo-forecast-years", "align": "start", "focusOffset": 100}, {"id": "demomaand", "title": "Omzet en resultaat van de demomaand", "page": "dashboard", "focus": ".demo-dashboard-section", "align": "start", "focusOffset": 100}, {"id": "scenario", "title": "Groeiscenario in Forecasting", "page": "forecasting", "tab": "overview"}, {"id": "kanalen", "title": "Vergelijking per verkoopkanaal", "page": "forecasting", "tab": "revenue-channel"}, {"id": "jaardetail", "title": "Exploitatie van het prognosejaar", "page": "dashboard", "click": "[data-forecast-year=\"2027\"]:visible", "focus": ".workspace-root", "align": "start"}],
   "omzet": [

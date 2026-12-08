@@ -1,6 +1,70 @@
 {
   "articles": [
     {
+      "slug": "webapp-retouraanvraag-klantbericht-wachtrij",
+      "kind": "inzicht",
+      "title": "Retouraanvraag onduidelijk? Vraag eerst de klant om uitleg",
+      "seo_title": "Retouraanvraag onduidelijk? Vraag eerst de klant om uitleg",
+      "description": "Bekijk hoe je een retouraanvraag verduidelijkt met een klantbericht en een aparte wachtrij. De WebApp-demo gebruikt fictieve gegevens en verstuurt niets.",
+      "summary": "Niet iedere retouraanvraag is meteen te beoordelen. In de WebApp kun je de klant eerst een vraag stellen. De aanvraag komt dan apart bij Wacht op antwoord, zonder dat je al goedkeurt of afwijst.",
+      "published_at": "2026-12-08T03:25:58+01:00",
+      "modified_at": "2026-12-08T03:25:58+01:00",
+      "sections": [
+        {
+          "heading": "Een vraag stellen is nog geen beslissing",
+          "paragraphs": [
+            "Een klant meldt bijvoorbeeld dat een koptelefoon aan één kant geen geluid geeft. Je wilt eerst weten met welke aansluiting het product is geprobeerd. Open de retouraanvraag en schrijf die vraag in Toelichting voor de klant. Met Klant mailen vraag je om uitleg zonder de aanvraag goed te keuren, af te wijzen of als ontvangen te registreren.",
+            "De interne notitie staat los van de toelichting voor de klant. Gebruik de notitie voor je eigen beoordeling en schrijf in het klantveld alleen tekst die de klant mag ontvangen. Een leeg klantbericht wordt tegengehouden."
+          ],
+          "screenshots": {
+            "module": "retourbeoordeling",
+            "views": [
+              "aanvragen",
+              "beoordeling"
+            ]
+          }
+        },
+        {
+          "heading": "Wachten zichtbaar houden",
+          "paragraphs": [
+            "Na het klantbericht verhuist de aanvraag naar Wacht op antwoord. De teller bij Te beoordelen loopt terug en de wachtlijst krijgt er een aanvraag bij. Zo blijven vragen die nog bij de klant liggen apart van aanvragen waarop je meteen kunt beslissen. De oorspronkelijke aanvraag, reden en eerdere voorbeeldberichten blijven bij elkaar.",
+            "Een bericht aan de klant maakt nog geen retourlabel en voert geen terugbetaling uit. Goedkeuren, afwijzen en annuleren blijven afzonderlijke keuzes. Bij goedkeuren controleer je eerst wie de retourzending betaalt; de fysieke ontvangst en inspectie horen bij de volgende stap."
+          ],
+          "screenshots": {
+            "module": "retourbeoordeling",
+            "views": [
+              "klantbericht",
+              "wachten"
+            ]
+          }
+        },
+        {
+          "heading": "Zelf proberen met fictieve aanvragen",
+          "paragraphs": [
+            "Open Retouren in de demo en kies Retouraanvragen. Klap een aanvraag open, vul een klantbericht in en probeer de aparte wachtlijst. Alle handelingen blijven in je browser: er worden geen echte e-mails, labels of terugbetalingen aangemaakt. Reset de demo om opnieuw te beginnen.",
+            "Dit praktijkvoorbeeld laat een bestaande werkwijze van onze eigen WebApp zien. Retourverwerking is maatwerk: de inrichting, kanalen en vervolgstappen spreken we per klant af. Het voorbeeld is beschikbaar in Nederlands, Engels, Duits en Frans, met beelden voor telefoon, tablet en desktop."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bekijk de interactieve WebApp-demo",
+          "url": "/demo/modulaire-webapp/",
+          "checked": "2026-12-07"
+        }
+      ],
+      "related": [
+        {
+          "title": "Bekijk de interactieve WebApp-demo",
+          "url": "/demo/modulaire-webapp/"
+        },
+        {
+          "title": "Ontdek welke modules bij jouw bedrijf passen",
+          "url": "/modulaire-webapp/"
+        }
+      ]
+    },
+    {
       "slug": "webapp-omzetheatmap-weekdag-tijdvak",
       "kind": "inzicht",
       "title": "Op welke dagen en tijden komt je omzet binnen?",

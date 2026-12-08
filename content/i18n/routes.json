@@ -1,4 +1,9 @@
 {
+  "/nieuws/webapp-retouraanvraag-klantbericht-wachtrij/": {
+    "en": "/en/news/return-request-customer-message-waiting-list/",
+    "de": "/de/neuigkeiten/ruecksendeanfrage-kundennachricht-warteliste/",
+    "fr": "/fr/actualites/demande-retour-message-client-attente/"
+  },
   "/nieuws/webapp-omzetheatmap-weekdag-tijdvak/": {"en": "/en/news/revenue-heatmap-weekday-time-slot/", "de": "/de/neuigkeiten/umsatz-heatmap-wochentag-zeitfenster/", "fr": "/fr/actualites/carte-chiffre-affaires-jour-creneau/"},
   "/nieuws/webapp-jaarverwachting-omzet-resultaat/": {"en": "/en/news/annual-forecast-revenue-and-operating-profit/", "de": "/de/neuigkeiten/jahresprognose-umsatz-und-betriebsergebnis/", "fr": "/fr/actualites/previsions-annuelles-chiffre-affaires-et-resultat/"},
   "/implementatie/": {
