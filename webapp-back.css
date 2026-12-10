@@ -1,0 +1,21 @@
+.webapp-back-button {
+  position: fixed;
+  inset-inline-start: max(12px, env(safe-area-inset-left));
+  inset-block-end: max(12px, calc(env(safe-area-inset-bottom) + 6px));
+  z-index: 45;
+  display: grid;
+  place-items: center;
+  inline-size: 46px;
+  block-size: 46px;
+  padding: 0;
+  border: 1px solid #7695cb;
+  border-radius: 50%;
+  background: #123d85;
+  color: #fff;
+  box-shadow: 0 3px 12px #11284d45;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.webapp-back-button[hidden] { display: none; }
+.webapp-back-button:active { background: #0c2d64; }
+.webapp-back-button:focus-visible { outline: 3px solid #fff; outline-offset: -5px; }

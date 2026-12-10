@@ -118,3 +118,10 @@
     if(link&&!link.closest('.language-picker')&&!link.getAttribute('href').startsWith('#'))link.setAttribute('href',url(link.href));
   },true);
 })();
+
+// Keep installed navigation available on pages generated from this shared script.
+if (!document.querySelector('script[src^="/webapp-back.js"]')) {
+  const script = document.createElement('script');
+  script.src = '/webapp-back.js?v=1';
+  document.head.append(script);
+}
