@@ -24,6 +24,9 @@ def expectations():
 def public_components(source):
     if '<footer class="site-footer"' not in source:
         return source
+    # Public pages share consent without changing or rebuilding native app captures.
+    source = re.sub(r'<script src="/website-cookies\.js(?:\?v=[^"]*)?" defer></script>', '', source)
+    source = source.replace('</head>', '<script src="/website-cookies.js?v=20261215" defer></script></head>', 1)
     def footer(match):
         block = re.sub(r'<li>\s*<a\b[^>]*href="/zoeken/"[^>]*>.*?</a>\s*</li>', '', match[0], flags=re.S)
         return re.sub(r'<div class="footer-contact">.*?</div>', '', block, flags=re.S)

@@ -77,6 +77,3 @@ document.querySelectorAll("[data-tabs]").forEach((group) => {
     });
   });
 });
-
-// Use the shared consent module on every public page.
-import('/website-cookies.js');
