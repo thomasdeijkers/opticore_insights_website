@@ -387,6 +387,40 @@
       "verified_images": 48,
       "scope": "Approved return-request cards, separate review/awaiting-reply tabs, customer message without a decision, internal note separation and fictional decision guards. New practical article in four languages. Other returns, warehouse, purchasing, advertising and financial parity work remains separate.",
       "verification": "Twelve local return workflow combinations and 1296 existing page/tab breadth checks passed. All twelve live article layouts, 48 screenshot variants, four demo editions, exact deployed source assets, localized feeds and sitemap verified. Approved article text and existing publication dates preserved. No production return actions or real emails/labels/refunds performed."
+    },
+    {
+      "slug": "webapp-inkoop-leverancierstotalen-20261214",
+      "includes_news": false,
+      "approved_candidate": "c14f62753ccae3b6fa249561b1caab14f6054157",
+      "approved_base": "3a0b22c8ed6be8b220823defb61bfc9eab9771a7",
+      "approved_fingerprint": "c5df0699342b3151098866f3f5a5705b368ebf9de40a3ba3f4fb438fd5bf2871",
+      "source_app_commit": "0be334571f7dd514dac0b46dd05e3ffae5915bdf",
+      "website_commit": "4c1d739b408b3aa2e34a8b624275a6796e02fbb9",
+      "upload_run": 49699887283,
+      "verified_deployment_run": 49699887283,
+      "completion_run": 49706778636,
+      "verified_at": "2026-12-16T03:04:18.408698+00:00",
+      "demo_urls": [
+        "https://opticore-insights.nl/demo/modulaire-webapp/",
+        "https://opticore-insights.nl/en/demo/modular-webapp/",
+        "https://opticore-insights.nl/de/demo/modulare-webapp/",
+        "https://opticore-insights.nl/fr/demo/application-web-modulaire/"
+      ],
+      "gallery_urls": [
+        "https://opticore-insights.nl/de/modulare-webapp/",
+        "https://opticore-insights.nl/de/webapp-konfigurieren/",
+        "https://opticore-insights.nl/en/modular-webapp/",
+        "https://opticore-insights.nl/en/webapp-builder/",
+        "https://opticore-insights.nl/fr/application-web-modulaire/",
+        "https://opticore-insights.nl/fr/configurer-application-web/",
+        "https://opticore-insights.nl/modulaire-webapp/",
+        "https://opticore-insights.nl/webapp-samenstellen/"
+      ],
+      "verified_images": 60,
+      "scope": "Approved purchase supplier summaries, separate fictional order list, quantity editing, local document preview and explicit simulated order confirmation, table-matching CSV, and distinct shared DE/FR order-list/on-order labels. Five purchase gallery scenes in four languages and three devices. No news article or date changes. Other app parity work remains separate.",
+      "verification": "Twelve local purchase workflow combinations and 24 local gallery checks passed on the exact approved merged source. Successful website workflow; five exact normalized live JS/CSS assets, four complete live translation dictionaries, existing news feed items/dates, 60 distinct live JPEGs and all 24 live gallery combinations verified. Four normal guest demo entry pages loaded the adapter and retained the normal navigation login gate. Deeper interactions were tested locally against identical deployed source without bypassing production authentication.",
+      "workflow_attempt": 2,
+      "resolved_deployment_issue": "Initial maintenance-begin check returned HTTP 200 instead of 503; upload was skipped and the prior live source was verified unchanged. One controlled resume used the identical approved release without source changes."
     }
   ],
   "pending_webapp_corrections": [
