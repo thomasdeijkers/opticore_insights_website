@@ -1483,5 +1483,241 @@
   "toggle": {"en": "toggle", "de": "toggle", "fr": "toggle"},
   "th[scope=\"col\"]": {"en": "th[scope=\"col\"]", "de": "th[scope=\"col\"]", "fr": "th[scope=\"col\"]"},
   "Groeiscenario in Forecasting — darkmode met fictieve gegevens.": {"en": "Growth scenario in Forecasting — dark mode with fictional data.", "de": "Wachstumsszenario in Forecasting — Dunkelmodus mit fiktiven Daten.", "fr": "Scénario de croissance dans Forecasting — mode sombre avec des données fictives."},
-  "Vergroot: Groeiscenario in Forecasting": {"en": "Enlarge: Growth scenario in Forecasting", "de": "Vergrößern: Wachstumsszenario in Forecasting", "fr": "Agrandir : Scénario de croissance dans Forecasting"}
+  "Vergroot: Groeiscenario in Forecasting": {"en": "Enlarge: Growth scenario in Forecasting", "de": "Vergrößern: Wachstumsszenario in Forecasting", "fr": "Agrandir : Scénario de croissance dans Forecasting"},
+  "Alle acties werken alleen in deze demo. Er wordt niets naar een leverancier gestuurd en geen voorraad ontvangen.": {
+    "en": "All actions stay inside this demo. Nothing is sent to a supplier and no stock is received.",
+    "de": "Alle Aktionen bleiben in dieser Demo. Es wird nichts an Lieferanten gesendet und kein Bestand eingebucht.",
+    "fr": "Toutes les actions restent dans cette démo. Rien n’est envoyé au fournisseur et aucun stock n’est réceptionné."
+  },
+  "Fictieve verpakkingsgegevens. Vracht is een indicatie per kg, exclusief toeslagen, minimumtarieven en invoerkosten. Rekenpallet: 1,44 m³; geen laadplan of offerte.": {
+    "en": "Fictional packaging data. Freight is an estimate per kg, excluding surcharges, minimum charges and import costs. Reference pallet: 1.44 m³; not a loading plan or quotation.",
+    "de": "Fiktive Verpackungsdaten. Fracht ist eine Schätzung pro kg ohne Zuschläge, Mindesttarife und Einfuhrkosten. Rechenpalette: 1,44 m³; kein Ladeplan oder Angebot.",
+    "fr": "Données d’emballage fictives. Fret estimé par kg, hors suppléments, tarifs minimaux et frais d’importation. Palette de référence : 1,44 m³ ; ni plan de chargement ni devis."
+  },
+  "Gewicht ontbreekt": {
+    "en": "Weight missing",
+    "de": "Gewicht fehlt",
+    "fr": "Poids manquant"
+  },
+  "Maten ontbreken": {
+    "en": "Dimensions missing",
+    "de": "Maße fehlen",
+    "fr": "Dimensions manquantes"
+  },
+  "Pallets onbekend": {
+    "en": "Pallets unknown",
+    "de": "Paletten unbekannt",
+    "fr": "Palettes inconnues"
+  },
+  "pallets": {
+    "en": "pallets",
+    "de": "Paletten",
+    "fr": "palettes"
+  },
+  "Geschatte vracht": {
+    "en": "Estimated freight",
+    "de": "Geschätzte Fracht",
+    "fr": "Fret estimé"
+  },
+  "Luchtvracht": {
+    "en": "Air freight",
+    "de": "Luftfracht",
+    "fr": "Fret aérien"
+  },
+  "Truck": {
+    "en": "Road freight",
+    "de": "Lkw",
+    "fr": "Fret routier"
+  },
+  "Zeevracht": {
+    "en": "Sea freight",
+    "de": "Seefracht",
+    "fr": "Fret maritime"
+  },
+  "Geen prestatiegegevens": {
+    "en": "No performance data",
+    "de": "Keine Leistungsdaten",
+    "fr": "Aucune donnée de performance"
+  },
+  "Alles naar te bestellen": {
+    "en": "Add all to order list",
+    "de": "Alle zur Bestellliste",
+    "fr": "Tout ajouter à la liste de commande"
+  },
+  "PDF order": {
+    "en": "Order PDF",
+    "de": "Bestell-PDF",
+    "fr": "PDF de commande"
+  },
+  "Bestel leverancier": {
+    "en": "Order from supplier",
+    "de": "Bei Lieferant bestellen",
+    "fr": "Commander au fournisseur"
+  },
+  "Leeg": {
+    "en": "Clear",
+    "de": "Leeren",
+    "fr": "Vider"
+  },
+  "De bestellijst is leeg. Voeg artikelen toe vanuit Besteladvies.": {
+    "en": "The order list is empty. Add items from Purchase advice.",
+    "de": "Die Bestellliste ist leer. Fügen Sie Artikel aus der Bestellempfehlung hinzu.",
+    "fr": "La liste de commande est vide. Ajoutez des articles depuis les conseils d’achat."
+  },
+  "Geen artikelen met besteladvies binnen deze filters.": {
+    "en": "No items with purchase advice match these filters.",
+    "de": "Keine Artikel mit Bestellempfehlung für diese Filter.",
+    "fr": "Aucun article avec conseil d’achat ne correspond à ces filtres."
+  },
+  "Artikelen staan op de bestellijst. Er is nog niets besteld.": {
+    "en": "Items are on the order list. Nothing has been ordered yet.",
+    "de": "Artikel stehen auf der Bestellliste. Es wurde noch nichts bestellt.",
+    "fr": "Les articles sont sur la liste. Rien n’a encore été commandé."
+  },
+  "Artikel uit de bestellijst verwijderd.": {
+    "en": "Item removed from the order list.",
+    "de": "Artikel aus der Bestellliste entfernt.",
+    "fr": "Article retiré de la liste de commande."
+  },
+  "Bestellijst leegmaken?": {
+    "en": "Clear the order list?",
+    "de": "Bestellliste leeren?",
+    "fr": "Vider la liste de commande ?"
+  },
+  "Alleen deze leverancier wordt uit de fictieve bestellijst verwijderd.": {
+    "en": "Only this supplier is removed from the fictional order list.",
+    "de": "Nur dieser Lieferant wird aus der fiktiven Bestellliste entfernt.",
+    "fr": "Seul ce fournisseur est retiré de la liste de commande fictive."
+  },
+  "Bestellijst voor deze leverancier leeggemaakt.": {
+    "en": "Order list cleared for this supplier.",
+    "de": "Bestellliste für diesen Lieferanten geleert.",
+    "fr": "Liste de commande vidée pour ce fournisseur."
+  },
+  "Voorbeeldbestelling bevestigen": {
+    "en": "Confirm example order",
+    "de": "Beispielbestellung bestätigen",
+    "fr": "Confirmer la commande fictive"
+  },
+  "Alleen de fictieve bestelling wordt vastgelegd. Er wordt niets verstuurd en geen voorraad ontvangen.": {
+    "en": "Only the fictional order is recorded. Nothing is sent and no stock is received.",
+    "de": "Nur die fiktive Bestellung wird erfasst. Es wird nichts versendet und kein Bestand eingebucht.",
+    "fr": "Seule la commande fictive est enregistrée. Rien n’est envoyé et aucun stock n’est réceptionné."
+  },
+  "Voorbeeldbestelling vastgelegd bij In bestelling.": {
+    "en": "Example order recorded under On order.",
+    "de": "Beispielbestellung unter Bestellt erfasst.",
+    "fr": "Commande fictive enregistrée dans En commande."
+  },
+  "Voorbeeld orderdocument": {
+    "en": "Example order document",
+    "de": "Beispiel-Bestelldokument",
+    "fr": "Exemple de document de commande"
+  },
+  "Lokale documentweergave met fictieve gegevens; geen echte PDF-order of leveranciersbericht.": {
+    "en": "Local document preview with fictional data; no real order PDF or supplier message.",
+    "de": "Lokale Dokumentvorschau mit fiktiven Daten; keine echte PDF-Bestellung oder Lieferantennachricht.",
+    "fr": "Aperçu local du document avec données fictives ; ni véritable commande PDF ni message au fournisseur."
+  },
+  "Kies een heel aantal van 1 tot 10000.": {
+    "en": "Choose a whole number from 1 to 10000.",
+    "de": "Wählen Sie eine ganze Zahl von 1 bis 10000.",
+    "fr": "Choisissez un nombre entier de 1 à 10000."
+  },
+  "Aantal en leverancierstotalen bijgewerkt.": {
+    "en": "Quantity and supplier totals updated.",
+    "de": "Menge und Lieferantensummen aktualisiert.",
+    "fr": "Quantité et totaux du fournisseur mis à jour."
+  },
+  "Besteladvies per leverancier": {
+    "en": "Purchase advice by supplier",
+    "de": "Bestellempfehlung je Lieferant",
+    "fr": "Conseils d’achat par fournisseur"
+  },
+  "Besteladvies per leverancier — darkmode met fictieve gegevens.": {
+    "en": "Purchase advice by supplier — dark mode with fictional data.",
+    "de": "Bestellempfehlung je Lieferant — Dunkelmodus mit fiktiven Daten.",
+    "fr": "Conseils d’achat par fournisseur — mode sombre avec données fictives."
+  },
+  "Vergroot: Besteladvies per leverancier": {
+    "en": "Enlarge: Purchase advice by supplier",
+    "de": "Vergrößern: Bestellempfehlung je Lieferant",
+    "fr": "Agrandir : conseils d’achat par fournisseur"
+  },
+  "Leverancier en artikelregels": {
+    "en": "Supplier and item lines",
+    "de": "Lieferant und Artikelpositionen",
+    "fr": "Fournisseur et lignes d’articles"
+  },
+  "Leverancier en artikelregels — darkmode met fictieve gegevens.": {
+    "en": "Supplier and item lines — dark mode with fictional data.",
+    "de": "Lieferant und Artikelpositionen — Dunkelmodus mit fiktiven Daten.",
+    "fr": "Fournisseur et lignes d’articles — mode sombre avec données fictives."
+  },
+  "Vergroot: Leverancier en artikelregels": {
+    "en": "Enlarge: Supplier and item lines",
+    "de": "Vergrößern: Lieferant und Artikelpositionen",
+    "fr": "Agrandir : fournisseur et lignes d’articles"
+  },
+  "preview": {
+    "en": "preview",
+    "de": "preview",
+    "fr": "preview"
+  },
+  "__I18N_3__ SKU · __I18N_4__ __I18N_5__ · __I18N_6__": {
+    "en": "__I18N_3__ SKU · __I18N_4__ __I18N_5__ · __I18N_6__",
+    "de": "__I18N_3__ SKU · __I18N_4__ __I18N_5__ · __I18N_6__",
+    "fr": "__I18N_3__ SKU · __I18N_4__ __I18N_5__ · __I18N_6__"
+  },
+  "add": {
+    "en": "add",
+    "de": "add",
+    "fr": "add"
+  },
+  "kg": {
+    "en": "kg",
+    "de": "kg",
+    "fr": "kg"
+  },
+  "remove": {
+    "en": "remove",
+    "de": "remove",
+    "fr": "remove"
+  },
+  "clear": {
+    "en": "clear",
+    "de": "clear",
+    "fr": "clear"
+  },
+  "pp-dialog": {
+    "en": "pp-dialog",
+    "de": "pp-dialog",
+    "fr": "pp-dialog"
+  },
+  "Draft changed": {
+    "en": "Draft changed",
+    "de": "Draft changed",
+    "fr": "Draft changed"
+  },
+  "kg ·": {
+    "en": "kg ·",
+    "de": "kg ·",
+    "fr": "kg ·"
+  },
+  "__I18N_4__ SKU · __I18N_5__ __I18N_6__ · __I18N_7__": {
+    "en": "__I18N_4__ SKU · __I18N_5__ __I18N_6__ · __I18N_7__",
+    "de": "__I18N_4__ SKU · __I18N_5__ __I18N_6__ · __I18N_7__",
+    "fr": "__I18N_4__ SKU · __I18N_5__ __I18N_6__ · __I18N_7__"
+  },
+  "Te bestellen": {
+    "en": "To order",
+    "de": "Zu bestellen",
+    "fr": "À commander"
+  },
+  "In bestelling": {
+    "en": "On order",
+    "de": "Bestellt",
+    "fr": "En commande"
+  }
+
 }

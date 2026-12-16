@@ -1,0 +1,190 @@
+/* Native reference: opticore-intern@0be334571f7dd514dac0b46dd05e3ffae5915bdf
+   Shared supplier summary block SHA256: 27e7ab538dfeca0d048423ca6eba778740e5d5929cbd3f0b85b69381979cbdd7 */
+.purchase-planning-section > summary {
+  grid-template-columns: minmax(160px, 1fr) minmax(0, 1.65fr) max-content max-content;
+  grid-template-areas: "supplier metrics score actions";
+  gap: 10px 16px;
+  padding: 10px 14px;
+}
+
+.purchase-planning-section > summary > .supplier-title { grid-area: supplier; text-align: left; }
+.purchase-planning-section .supplier-title strong {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.purchase-planning-section > summary > .purchase-supplier-summary {
+  grid-area: metrics;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.purchase-planning-section > summary > .supplier-report-score {
+  grid-area: score;
+  position: static;
+  justify-self: end;
+}
+
+.purchase-planning-section > summary > .purchase-planning-actions {
+  grid-area: actions;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 7px;
+  min-width: 0;
+}
+
+.purchase-planning-actions > :is(a, button) {
+  flex: 1 1 auto;
+  justify-content: center;
+  min-width: 0;
+  min-height: 34px;
+  white-space: normal;
+  text-align: center;
+}
+
+@media (min-width: 661px) and (max-width: 1180px) {
+  .purchase-planning-section > summary {
+    grid-template-columns: minmax(0, 1fr) max-content minmax(0, 42%);
+    grid-template-areas: "supplier score actions" "metrics metrics metrics";
+  }
+
+  .purchase-planning-section > summary > .purchase-supplier-summary {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 660px) {
+  .purchase-planning-section > summary {
+    grid-template-areas: "supplier score" "metrics metrics" "actions actions";
+  }
+
+  .purchase-planning-actions > :is(a, button) { min-height: 42px; }
+}
+
+
+.module-kpi-grid.purchase-logistics-kpis {display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:12px !important;}
+.module-kpi-grid.purchase-logistics-kpis.purchase-ordered-kpis {grid-template-columns:repeat(4,minmax(0,1fr)) !important;}
+.purchase-summary-card,.purchase-logistics-card {box-sizing:border-box; min-width:0; padding:20px; border:1px solid #395977; border-radius:12px; background:#132f4e; color:#eef6ff; text-align:left;}
+.purchase-summary-card {display:flex; flex-direction:column; gap:10px;}
+.purchase-summary-card h2,.purchase-logistics-card h2 {margin:0; font-size:14px; font-weight:600; line-height:1.5; color:#bfd1e3; overflow-wrap:anywhere;}
+.purchase-summary-card strong {display:block; font-size:clamp(22px,2vw,30px); font-weight:750; line-height:1.25; font-variant-numeric:tabular-nums; overflow-wrap:anywhere;}
+.purchase-summary-card p {margin:0; font-size:12px; line-height:1.5; color:#bfd1e3;}
+.purchase-summary-card.purchase-summary-priority {border-color:#e7a454; box-shadow:inset 0 3px #e7a454;}
+.purchase-summary-priority strong {color:#ffda8f;}
+.purchase-logistics-kpis > .purchase-logistics-card {grid-column:1/-1 !important;}
+.purchase-logistics-card h2 {color:#eef6ff; font-weight:700; font-size:16px;}
+.purchase-logistics-card dl {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin:18px 0;}
+.purchase-logistics-card dl > div {min-width:0; padding:0 16px; border-left:1px solid #395977;}
+.purchase-logistics-card dl > div:first-child {padding-left:0; border-left:0;}
+.purchase-logistics-card dt {font-size:13px; line-height:1.5; color:#bfd1e3; overflow-wrap:anywhere;}
+.purchase-logistics-card dd {margin:6px 0 0; font-size:clamp(20px,1.8vw,26px); font-weight:700; line-height:1.35; font-variant-numeric:tabular-nums; overflow-wrap:anywhere;}
+.purchase-logistics-card [data-logistics-missing] {margin:12px 0; padding:10px 12px; border-left:3px solid #e7a454; background:#3b3327; font-size:13px; line-height:1.5; color:#ffda8f; overflow-wrap:anywhere;}
+.purchase-logistics-card [data-logistics-missing]:empty {display:none;}
+.purchase-logistics-card .purchase-logistics-basis {margin:0; padding-top:12px; border-top:1px solid #395977; color:#bfd1e3; font-size:12px; line-height:1.6; overflow-wrap:anywhere;}
+.purchase-supplier-summary [data-supplier-package-volume], .purchase-supplier-summary [data-supplier-pallets] {white-space:normal; overflow-wrap:anywhere;}
+.purchase-supplier-summary .purchase-freight-estimates {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px 12px; flex-basis:100%; width:100%; max-width:420px; min-width:0;}
+.purchase-freight-estimates .purchase-freight-heading {grid-column:1/-1; font-size:11px; color:#b9cfdf;}
+.purchase-freight-estimates .purchase-freight-quote {grid-column:1/-1; white-space:normal; overflow-wrap:anywhere; font-size:12px; font-weight:650;}
+.purchase-freight-estimates .purchase-freight-option {display:flex; align-items:center; justify-content:flex-end; gap:6px; min-width:0;}
+.purchase-freight-option img {width:16px; height:16px; flex:0 0 16px; filter:invert(1); opacity:.8;}
+.purchase-freight-option [data-supplier-freight] {white-space:normal; overflow-wrap:anywhere; font-size:13px;}
+.module-kpi-grid.purchase-logistics-kpis.purchase-draft-kpis {margin-bottom:12px;}
+@media(min-width:761px) {
+ .module-kpi-grid.purchase-logistics-kpis.purchase-draft-kpis {grid-template-columns:repeat(3,minmax(0,1fr)) !important;}
+}
+@media(max-width:760px) {
+ .purchase-draft-kpis > .purchase-summary-priority {grid-column:1/-1;}
+}
+@media(max-width:1200px) {
+ .module-kpi-grid.purchase-logistics-kpis.purchase-ordered-kpis {grid-template-columns:repeat(2,minmax(0,1fr)) !important;}
+}
+@media(max-width:600px) {
+ .purchase-summary-card,.purchase-logistics-card {padding:16px;}
+ .purchase-logistics-card dl {grid-template-columns:minmax(0,1fr); gap:0; margin:6px 0;}
+ .purchase-logistics-card dl > div {
+   display:grid;
+   grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+   align-items:baseline;
+   gap:8px;
+   padding:6px 0;
+   border-left:0;
+ }
+ .purchase-logistics-card dl > div + div {border-top:1px solid var(--line);}
+ .purchase-logistics-card dd {margin:0; font-size:16px; text-align:right;}
+ .purchase-logistics-card .purchase-logistics-basis {padding-top:8px; font-size:12px;}
+}
+@media(max-width:900px) {
+ :is(#purchase-orders .po-summary,.purchase-planning-section .purchase-supplier-summary) .purchase-freight-estimates {
+   grid-column:1/-1;
+   max-width:none;
+   border-block:1px solid var(--line);
+   padding-block:6px;
+ }
+ :is(#purchase-orders .po-summary,.purchase-planning-section .purchase-supplier-summary) .purchase-freight-heading {font-size:13px;}
+ :is(#purchase-orders .po-summary,.purchase-planning-section .purchase-supplier-summary) .purchase-freight-option {justify-content:flex-start;}
+ :is(#purchase-orders .po-summary,.purchase-planning-section .purchase-supplier-summary) .purchase-freight-option [data-supplier-freight] {overflow-wrap:break-word;}
+}
+@media(max-width:660px) {
+ .purchase-planning-section > summary > .purchase-supplier-summary {
+   display:grid !important;
+   grid-template-columns:repeat(2,minmax(0,1fr));
+   gap:4px 12px !important;
+   font-size:13px;
+   text-align:left;
+   white-space:normal;
+ }
+ .purchase-planning-section [data-purchase-supplier-summary] {grid-column:1/-1;}
+}
+@media(max-width:380px) {
+ :is(#purchase-orders .po-summary,.purchase-planning-section .purchase-supplier-summary) .purchase-freight-option {
+   flex-direction:column;
+   align-items:flex-start;
+   gap:3px;
+ }
+}
+@media(max-width:420px) {
+ .module-kpi-grid.purchase-logistics-kpis:not(.purchase-draft-kpis),.module-kpi-grid.purchase-logistics-kpis.purchase-ordered-kpis {grid-template-columns:minmax(0,1fr) !important;}
+}
+@media(max-width:360px) {
+ .module-kpi-grid.purchase-logistics-kpis.purchase-draft-kpis {grid-template-columns:minmax(0,1fr) !important;}
+}
+[data-theme="light"] :is(.purchase-summary-card,.purchase-logistics-card) {background:#fff; color:#142d49; border-color:#bccddd;}
+[data-theme="light"] :is(.purchase-summary-card h2,.purchase-summary-card p,.purchase-logistics-card dt,.purchase-logistics-card .purchase-logistics-basis) {color:#48617a;}
+[data-theme="light"] .purchase-logistics-card h2 {color:#142d49;}
+[data-theme="light"] .purchase-summary-priority {border-color:#a6620c; box-shadow:inset 0 3px #a6620c;}
+[data-theme="light"] .purchase-summary-priority strong {color:#874800;}
+[data-theme="light"] .purchase-logistics-card [data-logistics-missing] {background:#fff3dd; color:#784400;}
+
+/* Local fictional demo adapter: scoped cards, semantic disclosure, accessible controls. */
+.pp-root{display:grid;gap:14px;min-width:0}
+.pp-root .purchase-planning-section{min-width:0;border:1px solid var(--line,#395977);border-radius:12px;background:var(--panel,#132f4e)}
+.pp-root .purchase-planning-section>summary{display:grid;align-items:center;padding:16px;cursor:pointer;list-style:none;gap:14px}
+.pp-root .purchase-planning-section>summary::-webkit-details-marker{display:none}
+.pp-root .supplier-title{display:grid;gap:5px;min-width:0}
+.pp-root .supplier-title em{font-size:12px;font-style:normal;color:var(--muted,#bfd1e3)}
+.pp-root .supplier-title strong{font-size:17px;line-height:1.4}
+.pp-root .supplier-title strong:before{content:'▸ ';color:#e7a454}
+.pp-root details[open] .supplier-title strong:before{content:'▾ '}
+.pp-root .purchase-supplier-summary{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:5px 14px;line-height:1.6;min-width:0;font-size:13px}
+.pp-root .supplier-report-score{font-size:12px;padding:5px 8px;border:1px solid var(--line,#395977);border-radius:8px;white-space:normal}
+.pp-root .purchase-planning-actions button{font:inherit;font-size:12px;padding:8px 10px;border:1px solid #536e88;border-radius:8px;background:#1a3b5d;color:#eef6ff;cursor:pointer}
+.pp-root .purchase-planning-actions button:focus-visible,.pp-root summary:focus-visible{outline:3px solid #e7a454;outline-offset:3px}
+.pp-root .workspace-table-scroll{border-top:1px solid var(--line,#395977);padding:10px}
+.pp-root input[type=number]{width:90px;max-width:100%;padding:8px;color:inherit;background:transparent;border:1px solid #71859b;border-radius:5px}
+.pp-root .pp-notice{margin:0;color:var(--muted,#bfd1e3);font-size:13px;line-height:1.6}
+.pp-root [data-pp-message]{padding:10px;border:1px solid var(--line,#395977);border-radius:8px}
+.pp-root [data-pp-message]:empty{display:none}
+.pp-root .purchase-freight-option{flex-direction:column;align-items:flex-end}
+.pp-root .purchase-freight-option b{font-size:11px;font-weight:500;color:var(--muted,#bfd1e3)}
+.pp-dialog{color:inherit;background:var(--panel,#132f4e);border:1px solid #71859b;border-radius:12px;padding:22px;max-width:min(580px,calc(100vw - 32px));max-height:85vh;overflow:auto}
+.pp-dialog::backdrop{background:#0009}
+.pp-dialog button{font:inherit;padding:10px 14px;margin:6px;border-radius:8px;cursor:pointer}
+.pp-dialog p{line-height:1.6}
+[data-theme=light] .pp-root .purchase-planning-section,[data-theme=light] .pp-dialog{background:#fff;color:#142d49}
+[data-theme=light] .pp-root .purchase-planning-actions button{background:#eef4f9;color:#142d49}
+[data-theme=light] .pp-root .purchase-freight-heading{color:#48617a}
+@media(max-width:1180px){.pp-root .purchase-supplier-summary{justify-content:flex-start}.pp-root .purchase-freight-option{align-items:flex-start}}
+@media(max-width:660px){.pp-root .purchase-planning-section>summary{grid-template-columns:minmax(0,1fr) auto}.pp-root .purchase-planning-actions{width:100%}.pp-root .supplier-report-score{max-width:95px}.pp-root .purchase-freight-estimates{grid-column:1/-1}}
+
+.pp-root .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

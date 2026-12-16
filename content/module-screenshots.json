@@ -190,7 +190,7 @@
   "inkoop": [
     {
       "id": "overzicht",
-      "title": "Besteladvies",
+      "title": "Besteladvies per leverancier",
       "page": "inkoop",
       "tab": "overview"
     },
@@ -210,6 +210,15 @@
       "id": "leveranciers",
       "title": "Leveranciersoverzicht",
       "page": "leveranciers"
+    },
+    {
+      "id": "leverancierregels",
+      "title": "Leverancier en artikelregels",
+      "page": "inkoop",
+      "tab": "overview",
+      "expand": ".pp-root .purchase-planning-section > summary",
+      "focus": ".pp-root",
+      "align": "start"
     }
   ],
   "marketing": [

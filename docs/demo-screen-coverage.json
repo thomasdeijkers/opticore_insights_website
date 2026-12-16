@@ -642,7 +642,7 @@
   "nativePicklistReference": "opticore-intern@253e6357",
   "latestReview": "opticore-intern@377e1af6",
   "latestBreadthAudit": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "pages": 50,
     "pageTabViews": 108,
     "languages": [
@@ -656,13 +656,13 @@
       834,
       1440
     ],
-    "scope": "Existing demo rendering; does not claim parity with all latest app changes."
+    "scope": "Rendering of every existing demo screen only; not full parity with the latest app."
   },
   "latestTargetedReview": {
-    "date": "2026-12-07",
-    "source": "opticore-intern@044112e75be9069208bfc538dfbc4fa388b40020",
-    "deployment": "https://github.com/thomasdeijkers/opticore-intern/actions/runs/47719330241",
-    "scope": "Return request cards, separate review/waiting tabs, customer message without a decision, cost choice and fictional decision guards. This is not a full returns/warehouse/refund parity update; other app changes remain separate.",
-    "review_document": "docs/website-concepts/2026-12-07-return-review.md"
+    "date": "2026-12-14",
+    "source": "opticore-intern@0be334571f7dd514dac0b46dd05e3ffae5915bdf",
+    "deployment": "https://github.com/thomasdeijkers/opticore-intern/actions/runs/49189247916",
+    "scope": "Purchase advice and draft supplier summaries, fictional packaging and freight estimates, separate draft and confirmed local purchase workflow. Other purchasing and app updates remain separate.",
+    "review_document": "docs/website-concepts/2026-12-14-purchase-suppliers.md"
   }
 }

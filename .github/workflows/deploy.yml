@@ -84,6 +84,8 @@ jobs:
           node --check assets/js/demo-picklist.js
           node --check assets/js/demo-marketing-reference.js
           node --check assets/js/demo-full-workspace.js
+          node --check assets/js/demo-purchase-planning.js
+          node scripts/test_purchase_planning.cjs
           node --check assets/js/usage-costs.js
           node --check assets/js/expectations-carousel.js
           node --check assets/js/implementation-roadmap.js
